@@ -989,7 +989,7 @@ body{overflow-x:clip}
 .dgr{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 28px}
 .dcd h2{font-size:20px;margin:16px 0 4px}.dcd h2 a:hover{text-decoration:underline}
 .dlb{position:relative;display:grid;place-items:center;aspect-ratio:16/10;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03);transition:border-color .2s}.dlb:hover{border-color:#6a6a70}
-.dlb .dlg{max-width:60%;max-height:34%;width:auto;height:auto}.dlb:hover .dlg{opacity:1}
+.dlb .dlg{max-width:60%;max-height:34%;width:auto;height:auto}.dlb .dlg.tl{max-height:62%}.dlg.hl.tl{max-height:96px}.dlb:hover .dlg{opacity:1}
 .dnm{font-size:22px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#d4d4d7;text-align:center;padding:0 16px}
 .dtg{position:absolute;top:12px;left:12px;display:flex;gap:6px;flex-wrap:wrap}.dtg i{font-style:normal;font-size:12px;padding:3px 8px;border-radius:6px;border:1px solid var(--line);color:var(--mute)}
 .dpl{margin:0;color:var(--mute);font-size:14px}
@@ -1156,7 +1156,7 @@ main .sh>div>h2{margin:0}
 /* developer cards */
 .gdc{display:flex;flex-direction:column}
 .gdc .dlb{aspect-ratio:auto;height:200px}
-.gdc .dlb .dlg{max-width:160px;max-height:64px}
+.gdc .dlb .dlg{max-width:160px;max-height:64px}.gdc .dlb .dlg.tl{max-height:104px}
 .gdc .gnm{font-size:20px;font-weight:500;line-height:1.3;margin:16px 16px 0}
 .gdc .gnm:hover{text-decoration:underline}
 .gdc .gpl{font-size:14px;line-height:20px;margin:4px 16px 0}
@@ -1306,7 +1306,7 @@ main .sh>div>h2{margin:0}
 </div><div class="gdc">
   <a class="dlb" href="/developers/al-ghurair-collection/">
     <span class="dtg" aria-hidden="true"><i>Apartments</i><i>Penthouses</i><i>Villas</i></span>
-    <span class="dnm">Al Ghurair Collection</span>
+    <img class="dlg" src="/img/dev/al-ghurair-collection-l1.svg" alt="Al Ghurair Collection logo" width="180" height="64" loading="lazy" decoding="async">
   </a>
   <a class="gnm" href="/developers/al-ghurair-collection/">Al Ghurair Collection</a>
   <span class="gpl">Dubai, UAE</span>
@@ -1316,7 +1316,7 @@ main .sh>div>h2{margin:0}
 </div><div class="gdc">
   <a class="dlb" href="/developers/amali-properties/">
     <span class="dtg" aria-hidden="true"><i>Apartments</i><i>Penthouses</i><i>Villas</i></span>
-    <span class="dnm">Amali Properties</span>
+    <img class="dlg" src="/img/dev/amali-properties-l1.svg" alt="Amali Properties logo" width="180" height="64" loading="lazy" decoding="async">
   </a>
   <a class="gnm" href="/developers/amali-properties/">Amali Properties</a>
   <span class="gpl">Dubai, UAE</span>
