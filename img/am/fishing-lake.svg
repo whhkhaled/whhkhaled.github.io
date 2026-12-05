@@ -1,0 +1,9 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.00006 20.9999C3.25005 20.3332 4.75004 20.3332 6.00004 20.9999C7.25003 21.6665 8.75002 21.6665 10 20.9999C11.25 20.3332 12.75 20.3332 14 20.9999C15.25 21.6665 16.75 21.6665 18 20.9999C19.25 20.3332 20.7499 20.3332 21.9999 20.9999" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2.00006 14.0001H21.9999" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.00003 8.00011V14.0001" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2.00006 17.4999C3.25005 16.8332 4.75004 16.8332 6.00004 17.4999C7.25003 18.1666 8.75002 18.1666 10 17.4999C11.25 16.8332 12.75 16.8332 14 17.4999C15.25 18.1666 16.75 18.1666 18 17.4999C19.25 16.8332 20.7499 16.8332 21.9999 17.4999" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 10.9999L13.9 8.19996C13.8055 8.07408 13.6574 8 13.5 8C13.3426 8 13.1944 8.07408 13.1 8.19996L11 10.9999" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.9999 10.9999L19.8537 7.47946C19.6722 7.18168 19.3487 6.99997 19 6.99997C18.6512 6.99997 18.3277 7.18168 18.1462 7.47946L16 10.9999" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="5.00004" cy="6.99996" rx="2.99998" ry="3.99997" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

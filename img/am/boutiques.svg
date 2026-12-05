@@ -1,0 +1,6 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="7" cy="11" rx="1.5" ry="1.5" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M17.1949 11.5537V11.5537C16.4158 12.7223 16 14.0955 16 15.5V15.5" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 15.5H2" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2 16C2 17.1046 2.89543 18 4 18H20C21.1046 18 22 17.1046 22 16V14.6791C22 13.0222 20.6569 11.6791 19 11.6791H18.4164C17.4849 11.6791 16.5663 11.4622 15.7331 11.0457L15.7205 11.0394C13.968 10.1631 12.5981 8.67423 11.8704 6.85505L11.6314 6.25746C11.2673 5.34737 10.2974 4.83522 9.34053 5.04787L3.56614 6.33107C2.65107 6.53442 2 7.34605 2 8.28344L2 16Z" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M15.7139 5C17.2127 5 18.4277 8.134 18.4277 12C18.4277 15.866 17.2127 19 15.7139 19" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5361 5C20.8969 5 22 8.134 22 12C22 15.866 20.8969 19 19.5361 19" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5361 19H15.7139" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19.5361 5H15.7139" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.03613 5C9.39689 5 10.5 8.134 10.5 12C10.5 15.866 9.39689 19 8.03613 19" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.03611 19H4.46387" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.03611 5H4.46387" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="4.46388" cy="12" rx="2.46388" ry="7" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.437 10.421H14.9474C15.2266 10.421 15.4943 10.5319 15.6917 10.7293C15.8891 10.9267 16 11.1945 16 11.4737V12.5263C16 12.8055 15.8891 13.0733 15.6917 13.2707C15.4943 13.4681 15.2266 13.579 14.9474 13.579H10.437" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.0719 10.421C13.3498 7.31665 14.4258 5 15.7139 5" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.7139 19C14.4259 19 13.3498 16.6833 13.0719 13.5789" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

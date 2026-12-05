@@ -1,0 +1,9 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3 15H13V21H3C2.44772 21 2 20.5523 2 20V16C2 15.4477 2.44772 15 3 15Z" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M14 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H13V4C13 3.44772 13.4477 3 14 3Z" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M8.4995 3H3.5005C3.04163 3 2.64165 3.3123 2.53036 3.75746L2.03036 5.75746C1.95567 6.0562 2.02278 6.37269 2.21228 6.6154C2.40179 6.85812 2.69254 6.99999 3.00048 7H8.99948C9.30741 7 9.59818 6.85813 9.78768 6.61541C9.97719 6.37269 10.0443 6.0562 9.96962 5.75746L9.46962 3.75746C9.35833 3.3123 8.95835 3.00001 8.4995 3Z" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 11H13" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M3 10V11" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 10V11" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M9 10V11" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

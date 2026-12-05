@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xplusproperties.com/sitemap-index.xml

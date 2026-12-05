@@ -1,0 +1,9 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9 18H15C16.1046 18 17 18.8954 17 20V20C17 20.5523 16.5523 21 16 21H8C7.44772 21 7 20.5523 7 20V20C7 18.8954 7.89543 18 9 18Z" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 11C12.1501 9.48756 13.4853 8.37491 15 8.49999C16.5147 8.37491 17.8499 9.48756 18 11" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 11C6.15011 9.48756 7.48529 8.37491 9 8.49999C10.5147 8.37491 11.8499 9.48756 12 11" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 6C12 4.61929 13.1193 3.5 14.5 3.5C15.8807 3.5 17 4.61929 17 6" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M7 6C7 4.61929 8.11929 3.5 9.5 3.5C10.8807 3.5 12 4.61929 12 6" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M12 14V6" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M5 14H19C19.5523 14 20 14.4477 20 15V15C20 16.6569 18.6569 18 17 18H7C5.34315 18 4 16.6569 4 15V15C4 14.4477 4.44772 14 5 14Z" stroke="#1C1C1E" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
