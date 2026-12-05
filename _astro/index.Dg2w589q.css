@@ -963,45 +963,22 @@ body{overflow-x:clip}
 .lf .tel{display:flex;align-items:center;gap:10px;height:48px;border-radius:8px;border:1px solid var(--line);background:transparent;padding:0 16px}.lf .tel em{font-style:normal;font-weight:600}.lf .tel input[type=tel]{flex:1;height:100%;border:0;padding:0;border-radius:0;outline:0}
 @media(max-width:900px){.cf{padding-top:360px}#cfi{height:480px!important}.cf .pan{background:linear-gradient(to bottom,rgba(11,11,12,0),rgba(11,11,12,.92) 120px,#0b0b0c)}}
 
-/* ===== Light theme (2026-12-05): the reference site moved to white pages, dark text and blue buttons.
-   Dark blocks (hero, banners, closing form, footer, lightbox) keep the dark palette via the scoped variables below. ===== */
-:root{color-scheme:light;--ink:#1c1c1e;--mute:rgba(28,28,30,.72);--line:rgba(28,28,30,.1);--soft:#f5f5f5;--tint:#f5f5f5;--tint2:#e9e9eb;--act:#00a3f4;--blue:#00a3f4;--blue2:#006699}
-body{background:#fff;color:var(--ink)}
-.hero,.pjh,.bn,.bn2,.cf,.sell,footer,.lbx,.mapv-n,.ac .dt,.plg .pc .badge{--ink:#f5f5f6;--mute:rgba(245,245,246,.72);--line:rgba(255,255,255,.14);--soft:rgba(255,255,255,.06);--tint:rgba(255,255,255,.08);--tint2:rgba(255,255,255,.16)}
-footer{background:#1c1c1e;border-top:0}
-.btn{background-color:var(--blue);background-image:linear-gradient(90deg,var(--blue) 50%,var(--blue2) 50%);color:#fff}
-.btn.t,.fpc .btn,.rc .btn,.svc .btn{background:transparent;background-image:none;border:1px solid var(--line);color:var(--ink)}
-.btn.t:hover,.fpc .btn:hover,.rc .btn:hover,.svc .btn:hover{border-color:var(--ink)}
-.btn.w{background:#fff;background-image:none;color:#1c1c1e}
-header .btn{background-color:var(--blue);background-image:linear-gradient(90deg,var(--blue) 50%,var(--blue2) 50%);color:#fff}
-header.fix,header.solid,header:has(.ni.sub:not(.x):hover),header:has(.ni.sub:not(.x):focus-within){background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line);border-color:var(--line)}
-.mp,.nv.open,.msh,.xlm,.fdr,.fdd,.ckb{background:#fff;color:var(--ink)}
-.mc a.bg,.mc a:hover,.msub:hover,.fg a:hover{color:var(--ink)}
-.ph{background:#f0f0f0}
-form input[type=text],form input[type=email],.tel{background:#fff;border-color:var(--line);color:var(--ink)}
-.cf input[type=text],.cf input[type=email],.cf .tel{color:#fff}
-.ck input,.lm-f .ck input,.fdd input{accent-color:var(--blue)}
-.box .btn{background-color:var(--blue)}
-.chip.on,.dch button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.chip:hover,.dch button:hover{border-color:var(--ink)}
-.fp .tabs2 button.on,.sn a.on,.lm button.on,.pnav .on{background:var(--tint2);color:var(--ink)}
-.dlg{filter:brightness(0);opacity:.85}
-.skip{background:#fff;color:var(--ink)}
-.lbar .so option,.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#fff;color:var(--ink)}
-.leaflet-popup-content a{color:var(--blue)}
-.leaflet-container,#mapv{background:#e9ecef}
-.lo .map iframe{filter:none}
-.crumbs span,.crumbs i{color:rgba(28,28,30,.48)}
+/* ===== Reference layout (2026-12-05) in our own colors: top shade, hero box sizes, floating call + WhatsApp.
+   Colors stay black on purpose (Khaled's choice); everything else follows the reference. ===== */
+:root{--blue:var(--ink)}
 .kvl a{color:var(--blue);text-decoration:none}
-.sn{background:rgba(255,255,255,.92);border-color:var(--line);box-shadow:0 4px 16px rgba(0,0,0,.08)}
-header.fix .logo img,header.solid .logo img,.msh-top .logo img{filter:brightness(.55) contrast(1.4)}
-.am li img{filter:none;opacity:1}
 @media(min-width:901px){.fpr{grid-auto-columns:calc((100% - 16px)/2)}}
-.fpc .btn{background:rgba(0,163,244,.08);background-image:none;border:0;color:var(--blue)}
-.fpc .btn:hover{background:rgba(0,163,244,.16)}
-.fpc:hover{border-color:var(--line)}
-.fpc .plan{background:#fff}
-/* project hero exactly like the reference: top shade, glass box inside the 1440 container, stats on top with dividers */
+/* secondary buttons: soft tint, our colors */
+.btn.t,.rc .btn,.svc .btn,.fpc .btn,.am .more,.lo .lk{background:var(--tint);background-image:none;border:0;color:var(--blue)}
+.btn.t:hover,.rc .btn:hover,.svc .btn:hover,.fpc .btn:hover,.am .more:hover,.lo .lk:hover{background:var(--tint2);border:0}
+.hero .btn.t,.pjh .btn.t,.bn .btn.t,.cf .btn.t,.sell .btn.t,footer .btn.t{background:rgba(255,255,255,.1);color:#fff}
+.lo .lk{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:8px;font-size:14px}
+.pp .btn{background:transparent;background-image:none;border:1px solid var(--line);color:var(--ink)}
+.pp .btn:hover{border-color:var(--ink)}
+.pp .tb{border:1px solid var(--line);border-radius:8px}
+.pp .pr .ic,.am li .ic{background:transparent;color:var(--blue)}
+.pc .fr{color:var(--blue)}
+/* project hero like the reference: top shade, glass box inside the 1440 container, stats on top with dividers */
 .pjh::before{height:400px;background:linear-gradient(180deg,rgba(0,0,0,.8),rgba(0,0,0,0))}
 @media(min-width:901px){
 .pjh .glass{left:max(56px,calc((100% - 1440px)/2 + 24px));right:max(56px,calc((100% - 1440px)/2 + 24px));min-height:0;padding:24px;background:rgba(28,28,30,.48);backdrop-filter:blur(100px);-webkit-backdrop-filter:blur(100px);align-items:stretch}
@@ -1011,39 +988,16 @@ header.fix .logo img,header.solid .logo img,.msh-top .logo img{filter:brightness
 .pjh .kv2 .row>div{padding:0 24px;border-left:1px solid rgba(255,255,255,.1)}
 .pjh .kv2 .row>div:last-child{padding-right:0}
 .pjh .kv2 small{margin-bottom:23px;line-height:23px}
+.hd{height:56px}
 }
-/* floating contact: call (blue) over WhatsApp (green) in one soft pill, like the reference */
+/* floating contact: call over WhatsApp */
 .fcall{display:none}
 @media(min-width:601px){
 .wa{right:40px;bottom:40px;width:64px;height:64px;background:#25d366;color:#fff;box-shadow:0 0 0 8px rgba(51,51,51,.16)}
 .wa svg{width:30px;height:30px}
-.fcall{position:fixed;right:40px;bottom:120px;z-index:40;width:64px;height:64px;border-radius:50%;background:#007aff;color:#fff;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(51,51,51,.16)}
+.fcall{position:fixed;right:40px;bottom:120px;z-index:40;width:64px;height:64px;border-radius:50%;background:#fff;color:#0b0b0c;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(51,51,51,.16)}
 .fcall svg{width:28px;height:28px}
 }
-@media(min-width:901px){.hd{height:56px}}
-/* secondary buttons: light blue with blue text (reference) */
-.btn.t,.rc .btn,.svc .btn,.fpc .btn,.am .more,.lo .lk{background:rgba(0,163,244,.08);background-image:none;border:0;color:var(--blue)}
-.btn.t:hover,.rc .btn:hover,.svc .btn:hover,.fpc .btn:hover,.am .more:hover,.lo .lk:hover{background:rgba(0,163,244,.16);border:0}
-.hero .btn.t,.pjh .btn.t,.bn .btn.t,.cf .btn.t,.sell .btn.t,footer .btn.t{background:rgba(255,255,255,.1);color:#fff}
-/* guidance block: soft grey band, underline fields */
-.lf{background:rgba(28,28,30,.04)}
+/* guidance block: soft band, underline fields */
+section.lf{background:rgba(255,255,255,.04)}
 .lf input[type=text],.lf input[type=email],.lf .tel{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:0 8px;background:transparent}
-.pp .pr .ic,.am li .ic{background:transparent;color:var(--blue)}
-.pp .tb{border:1px solid var(--line);border-radius:8px}
-.lo .lk{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:8px;font-size:14px}
-.pp .btn{background:transparent;background-image:none;border:1px solid var(--line);color:var(--ink)}
-.pp .btn:hover{border-color:var(--ink)}
-.pp .tb,.pp .tb button,.pp .tb span{background:#fff}
-input::placeholder,.flb .q input::placeholder{color:rgba(28,28,30,.48)}
-.hero input::placeholder,.cf input::placeholder,.pjh input::placeholder,footer input::placeholder{color:rgba(245,245,246,.6)}
-input,select,textarea{color:var(--ink)}
-section.lf{background:#f7f7f8}
-.pc .fr{color:var(--blue)}
-.mp{color:var(--ink)}
-.mc small,.mx small{color:rgba(28,28,30,.48)}
-.mc a{color:rgba(28,28,30,.86)}
-.mc a.bg,.mc a:hover{color:var(--ink)}
-footer .fg a:hover{color:#fff}
-.svc small{color:rgba(28,28,30,.48)}
-.lm-or{color:rgba(28,28,30,.48)}
-.xlm .fine,.xlm .fine a{color:var(--mute)}
