@@ -655,7 +655,7 @@ header.solid{background:#0b0b0c}
 .crumbs{display:flex;gap:8px;flex-wrap:wrap;font-size:14px;line-height:20px;color:var(--ink)}
 .crumbs a{color:var(--ink)}.crumbs span{color:rgba(245,245,246,.48)}.crumbs i{font-style:normal;color:rgba(245,245,246,.48)}
 /* project hero */
-.pjh{position:relative;height:min(900px,100svh);min-height:640px;overflow:hidden}
+.pjh{position:relative;height:100svh;min-height:640px;overflow:hidden}
 .pjh>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pjh::before{content:"";position:absolute;inset:0 0 auto;height:200px;background:linear-gradient(180deg,rgba(0,0,0,.55),transparent);z-index:1}
 .pjh .glass{position:absolute;left:56px;right:56px;bottom:32px;z-index:2;min-height:301px;padding:24px 24px 32px;border-radius:12px;background:rgba(18,18,20,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
