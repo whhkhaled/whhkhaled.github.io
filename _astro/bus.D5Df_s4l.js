@@ -1,0 +1,1 @@
+const i=t=>document.dispatchEvent(new CustomEvent("xp:want",{detail:t})),s=[],l=t=>{for(;s.length;)t(...s.shift());return()=>{}};let e=null;const n=[],o=t=>{for(e=t;n.length;)t(n.shift());return()=>{e===t&&(e=null)}},r=t=>{if(e)return e(t);n.push(t),i("lightbox")},u=t=>document.dispatchEvent(new CustomEvent("xp:ready",{detail:t}));export{u as a,o as b,r as o,l as r};
