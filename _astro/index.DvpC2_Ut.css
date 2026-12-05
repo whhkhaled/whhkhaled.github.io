@@ -958,3 +958,6 @@ body{overflow-x:clip}
 
 /* 901-1200px: keep the project page two-column like the reference site (stacked only on phones) */
 @media(min-width:901px) and (max-width:1200px){.ov .g{grid-template-columns:minmax(0,1fr) 380px}.pp .g{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.am .g{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px}.lo .g{grid-template-columns:280px minmax(0,1fr);gap:40px}}
+
+.cf .ftl{margin:16px 0 0;padding:0;list-style:none;color:rgba(255,255,255,.8);font-size:16px;line-height:1.5}.cf .ftl li{padding:2px 0}
+.lf .tel{display:flex;align-items:center;gap:10px;height:48px;border-radius:8px;border:1px solid var(--line);background:transparent;padding:0 16px}.lf .tel em{font-style:normal;font-weight:600}.lf .tel input[type=tel]{flex:1;height:100%;border:0;padding:0;border-radius:0;outline:0}
