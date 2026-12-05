@@ -955,3 +955,6 @@ body{overflow-x:clip}
 .dno{color:var(--mute);margin-top:24px}
 @media(max-width:1000px){.dgr{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.dgr{grid-template-columns:1fr}.dst{gap:20px}.dst div{padding-right:20px}.dhd{flex-direction:column;align-items:flex-start}}
+
+/* 901-1200px: keep the project page two-column like the reference site (stacked only on phones) */
+@media(min-width:901px) and (max-width:1200px){.ov .g{grid-template-columns:minmax(0,1fr) 380px}.pp .g{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.am .g{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px}.lo .g{grid-template-columns:280px minmax(0,1fr);gap:40px}}
