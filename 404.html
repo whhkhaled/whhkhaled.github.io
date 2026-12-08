@@ -1234,7 +1234,7 @@ header{view-transition-name:site-header}
 .acd{display:block}
 .acd .ph{position:relative;aspect-ratio:16/10;border-radius:12px;overflow:hidden;background:var(--soft)}
 .acd:hover .ph img{transform:scale(1.04)}
-.acd h3{font-size:20px;font-weight:500;line-height:1.3;margin:18px 0 8px}
+.acd :is(h2,h3){font-size:20px;font-weight:500;line-height:1.3;margin:18px 0 8px}
 .acd p{font-size:15px;line-height:1.5;color:var(--mute);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 .arh{position:relative;aspect-ratio:21/9;border-radius:16px;overflow:hidden;margin-bottom:56px}
 .arx{display:grid;grid-template-columns:260px minmax(0,740px);gap:80px;padding-bottom:48px}
@@ -1282,6 +1282,9 @@ header{view-transition-name:site-header}
 .hr .hfav{margin-inline-start:-12px}
 @media(max-width:900px){.hd .hr{gap:6px}.hr .hfav{margin:0}}
 .hr details.lang{height:40px}
+
+.kv2 b[data-usd]::after{content:attr(data-usd);display:block;margin-top:4px;font-size:14px;font-weight:400;letter-spacing:0;color:rgba(255,255,255,.65);direction:ltr;unicode-bidi:isolate}[dir=rtl] .kv2 b[data-usd]::after{text-align:end}
+@media(max-width:700px){.kv2 .row{gap:14px;justify-content:space-between}.kv2 .row>div{flex:0 1 auto;width:auto;min-width:0}.kv2 .row b{font-size:17px}}
 </style><link rel="modulepreload" href="/_astro/urls.CBMQOIEu.js"><link rel="modulepreload" href="/_astro/site.EmzSak2u.js"><link rel="modulepreload" href="/_astro/media.BqRDc6LY.js"></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
