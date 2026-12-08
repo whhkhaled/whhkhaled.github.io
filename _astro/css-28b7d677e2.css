@@ -1044,18 +1044,18 @@ section.lf{background:rgba(255,255,255,.04)}
 /* cookie bar: animate opacity/transform only (compositor), visibility switches at the end */
 .ckb{transition:opacity .3s,transform .3s}
 /* Arabic pages: system Arabic fonts after Manrope (Latin names keep Manrope), no letter-spacing (it breaks joined letters) */
-[lang=ar] body,[lang=ar] button,[lang=ar] input,[lang=ar] select,[lang=ar] textarea{font-family:Manrope,'SF Arabic','Geeza Pro','Noto Sans Arabic','Segoe UI',Tahoma,sans-serif}
-[lang=ar] *{letter-spacing:0!important}
+:is([lang=ar],[lang=fa]) :is(body,button,input,select,textarea){font-family:Manrope,'SF Arabic','Geeza Pro','Noto Sans Arabic','Segoe UI',Tahoma,sans-serif}
+:is([lang=ar],[lang=fa]) *{letter-spacing:0!important}
 /* Arabic pages: photo sliders keep left-to-right movement (their scripts count from the left); card rails start at the right */
 [dir=rtl] .dv,[dir=rtl] .pom,[dir=rtl] .pom-t,[dir=rtl] .rail2,[dir=rtl] .gal,[dir=rtl] .lbx-th,[dir=rtl] .r:has(>[data-t=pom],>[data-t=pgr2]){direction:ltr}
 [dir=rtl] .pom-t>*,[dir=rtl] .rail2>*{direction:rtl}
 /* Arabic letters sit taller than Latin: more room between heading lines */
-[lang=ar] h1,[lang=ar] h2,[lang=ar] h3,[lang=ar] .h1{line-height:1.4}
-[lang=ar] p{line-height:1.75}
+:is([lang=ar],[lang=fa]) :is(h1,h2,h3,.h1){line-height:1.4}
+:is([lang=ar],[lang=fa]) p{line-height:1.75}
 /* Arabic pages: phone numbers, e-mail and number fields read left to right */
 [dir=rtl] a[href^="tel:"]:not(.fcall){direction:ltr;unicode-bidi:isolate}
 [dir=rtl] input[type=tel],[dir=rtl] input[type=email]{direction:ltr;text-align:end}
-[dir=rtl] select[aria-label="رمز الدولة"]{direction:ltr}
+[dir=rtl] .lm-tel select{direction:ltr}
 [dir=rtl] .dts,[dir=rtl] .badge b,[dir=rtl] .badge span:first-child,[dir=rtl] .badge i{direction:ltr}
 /* Arabic forms: "+971 50 123 4567" as one left-to-right number, on the right side of the field */
 [dir=rtl] label.tel,[dir=rtl] .lm-tel{direction:ltr}
@@ -1064,13 +1064,21 @@ section.lf{background:rgba(255,255,255,.04)}
 @supports(field-sizing:content){[dir=rtl] label.tel input[type=tel]{width:auto;field-sizing:content;min-width:2em}}
 [dir=rtl] .lm-tel input[type=tel]{text-align:start}
 /* Russian and Chinese pages: one system font per page (Manrope here has Latin letters only); long Russian words may break */
-:is([lang=ru],[lang=tr]) :is(body,button,input,select,textarea){font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans',Arial,sans-serif}
 [lang=zh] body,[lang=zh] button,[lang=zh] input,[lang=zh] select,[lang=zh] textarea{font-family:Manrope,'PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',sans-serif}
 [lang=ru] h1,[lang=ru] h2,[lang=ru] h3{overflow-wrap:break-word;hyphens:manual}
 [lang=zh] h1,[lang=zh] h2,[lang=zh] h3{line-height:1.3}[lang=zh] p{line-height:1.8}
 /* translated tab labels can be wider than a phone: the bar scrolls inside itself */
 @media(max-width:640px){[lang=ru] .tabs2{max-width:100%;overflow-x:auto;scrollbar-width:none}[lang=ru] .tabs2 button{flex:0 0 auto}}
 
+/* Cyrillic and extended Latin letters (Russian, Turkish) in the site's own font; loaded only by pages that use them */
+@font-face{font-family:'Manrope';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/manrope-cyr-400.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/manrope-ext-400.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/manrope-cyr-500.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/manrope-ext-500.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/manrope-cyr-600.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/manrope-ext-600.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/manrope-cyr-700.woff2) format('woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/manrope-ext-700.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
 /* language menu in the header: globe + current language, the list opens under it */
 .hr details.lang{position:relative;display:block;padding:0}
 .hr .lang summary{display:flex;align-items:center;gap:8px;height:40px;padding:0 12px;border-radius:8px;list-style:none;cursor:pointer;font-size:14px;color:#fff;transition:background .2s}
@@ -1100,6 +1108,54 @@ section.lf{background:rgba(255,255,255,.04)}
 [lang=de] .lang summary::after{content:'DE'}[lang=tr] .lang summary::after{content:'TR'}
 [lang=de] :is(h1,h2,h3){hyphens:auto}
 .mlang a{padding:6px 8px}
+[lang=fa] .lang summary,.langm a[hreflang=fa],.mlang a[hreflang=fa]{--flag:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 16'%3E%3Crect width='24' height='16' fill='%23fff'/%3E%3Crect width='24' height='5.34' fill='%23239f40'/%3E%3Crect y='10.67' width='24' height='5.33' fill='%23da0000'/%3E%3C/svg%3E")}
+[lang=fa] .lang summary::after{content:'فارسی'}
+
+/* phones: the first screen breathes - photo, headline, then one swipeable row of cards; WhatsApp is a small round button */
+@media(max-width:640px){
+.hero .ctn{justify-content:space-between}
+.hero{padding:104px 0 0}
+.hero .acts{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -20px;padding:0 20px 104px;scroll-padding:0 20px}
+.hero .acts::-webkit-scrollbar{display:none}
+.hero .acts .act{flex:0 0 58%;scroll-snap-align:start}
+.wa{inset-inline-start:auto;inset-inline-end:16px;bottom:16px;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;gap:0;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.wa span{display:none}
+.wa svg{width:27px;height:27px}
+/* right-to-left pages: the stylesheet is mirrored by the build, no rule needed */
+.hero .acts .act span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.hero .acts .act b{font-size:15px;line-height:1.3;margin-bottom:4px}
+}
+
+/* --- calm luxury: lighter headlines, glass header, slow motion. Nothing moves with reduced motion. --- */
+:root{--ease:cubic-bezier(.16,1,.3,1)}
+html:not([dir=rtl]):not([lang=zh]) :is(h1,h2,.hero h1){font-weight:500}
+header.fix{background:rgba(6,6,7,.72);-webkit-backdrop-filter:blur(22px) saturate(1.3);backdrop-filter:blur(22px) saturate(1.3)}
+.btn{transition:background .45s var(--ease),color .45s var(--ease),border-color .45s var(--ease)}
+.pc{transition:border-color .5s var(--ease)}
+.ph img{transition:transform 1.4s var(--ease)}
+.ab .ph{overflow:hidden}
+.ab .ph:hover img,.ac:hover .ph img{transform:scale(1.04)}
+@media(prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+header{view-transition-name:site-header}
+::view-transition-old(root){animation:vt-out .25s ease both}
+::view-transition-new(root){animation:vt-in .5s var(--ease) both}
+@keyframes vt-out{to{opacity:0}}
+@keyframes vt-in{from{opacity:0}}
+.hero>.ph :is(img,video){animation:h-zoom 3.2s var(--ease) both}
+@keyframes h-zoom{from{transform:scale(1.08)}}
+.hero h1{animation:h-rise 1.3s var(--ease) both}
+@keyframes h-rise{from{transform:translateY(28px)}}
+.hero .badge,.hero .sub,.hero .srch,.hero .act{animation:h-in 1.2s var(--ease) .15s both}
+.hero .sub{animation-delay:.25s}.hero .srch{animation-delay:.35s}
+.hero .act{animation-delay:calc(.4s + var(--i,0)*.08s)}
+.hero .act:nth-child(2){--i:1}.hero .act:nth-child(3){--i:2}.hero .act:nth-child(4){--i:3}.hero .act:nth-child(5){--i:4}
+@keyframes h-in{from{opacity:0;transform:translateY(22px)}}
+@supports(animation-timeline:scroll()){
+.hero>.ph{animation:h-par linear both;animation-timeline:scroll();animation-range:0 100vh}
+@keyframes h-par{to{transform:translateY(14%)}}
+}
+}
 /* Area and developer guides (/areas/..., /developers/<dev>/). Sizes measured on the reference site at 1440 px;
    colours are ours (black, white buttons). Loaded only by the guide views. */
 main .sh>div>h2{margin:0}
