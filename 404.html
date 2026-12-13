@@ -1390,6 +1390,17 @@ html.thx *,html.thx *::before,html.thx *::after{transition:background-color .35s
 .thm:focus:not(:focus-visible){outline:0}
 /* light: the room left under the footer for the phone WhatsApp button keeps the footer colour (no white strip) */
 [data-theme=light] footer{box-shadow:0 160px 0 0 #0f0f11}
+/* header logo: a polished-metal reflection keeps sweeping across the X+ (only inside the letters, no halo) */
+#hd .logo picture{position:relative;display:block}
+#hd .logo picture::after{content:"";position:absolute;inset:0;pointer-events:none;
+  -webkit-mask:url(/brand/logo-xplus.webp) center/contain no-repeat;mask:url(/brand/logo-xplus.webp) center/contain no-repeat;
+  background:linear-gradient(110deg,transparent 0%,transparent 34%,rgba(40,40,46,.55) 42%,#fff 49%,#fff 51%,rgba(40,40,46,.35) 58%,transparent 66%,transparent 100%) no-repeat;
+  background-size:300% 100%;background-position:120% 0;animation:logo-shine 3.2s cubic-bezier(.45,0,.2,1) infinite}
+#hd .logo img{filter:contrast(1.12) brightness(1.04)}
+@keyframes logo-shine{0%{background-position:120% 0}55%,100%{background-position:-20% 0}}
+[data-theme=light] #hd .logo picture::after{opacity:.75}
+@media (prefers-reduced-motion:reduce){#hd .logo picture::after{animation:none;opacity:0}}
+[data-theme=light] #hd:is(.fix,.solid,:has(.ni.sub:not(.x):hover),:has(.ni.sub:not(.x):focus-within),:has(.nv.open)) .logo img{filter:brightness(.18) contrast(1.2)}
 </style><link rel="modulepreload" href="/_astro/urls.GIAenIrx.js"><link rel="modulepreload" href="/_astro/site.ByoZ2pWE.js"><link rel="modulepreload" href="/_astro/media.BqRDc6LY.js"></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
