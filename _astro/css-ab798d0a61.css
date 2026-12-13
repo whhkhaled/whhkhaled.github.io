@@ -1350,14 +1350,40 @@ html.thx *,html.thx *::before,html.thx *::after{transition:background-color .35s
 .thm:focus:not(:focus-visible){outline:0}
 /* light: the room left under the footer for the phone WhatsApp button keeps the footer colour (no white strip) */
 [data-theme=light] footer{box-shadow:0 160px 0 0 #0f0f11}
-/* header logo: a polished-metal reflection keeps sweeping across the X+ (only inside the letters, no halo) */
-#hd .logo picture{position:relative;display:block}
-#hd .logo picture::after{content:"";position:absolute;inset:0;pointer-events:none;
+
+[data-theme=light] #hd:is(.fix,.solid,:has(.ni.sub:not(.x):hover),:has(.ni.sub:not(.x):focus-within),:has(.nv.open)) .logo img{filter:brightness(.18) contrast(1.2)}
+
+/* METAL FINISH (2026-12-14): polished-silver touches, light reflections only, never a glow or halo */
+/* 1. logo everywhere (header, phone menu, footer): a reflection sweeps across the X+ almost nonstop */
+.logo picture{position:relative;display:block}
+.logo picture::after{content:"";position:absolute;inset:0;pointer-events:none;
   -webkit-mask:url(/brand/logo-xplus.webp) center/contain no-repeat;mask:url(/brand/logo-xplus.webp) center/contain no-repeat;
   background:linear-gradient(110deg,transparent 0%,transparent 34%,rgba(40,40,46,.55) 42%,#fff 49%,#fff 51%,rgba(40,40,46,.35) 58%,transparent 66%,transparent 100%) no-repeat;
   background-size:300% 100%;background-position:120% 0;animation:logo-shine 2.4s cubic-bezier(.4,0,.25,1) infinite}
-#hd .logo img{filter:contrast(1.12) brightness(1.04)}
+.flogo picture::after{animation-delay:-1.2s}
+.logo img{filter:contrast(1.12) brightness(1.04)}
 @keyframes logo-shine{0%{background-position:120% 0}88%,100%{background-position:-20% 0}}
-[data-theme=light] #hd .logo picture::after{opacity:.75}
-@media (prefers-reduced-motion:reduce){#hd .logo picture::after{animation:none;opacity:0}}
-[data-theme=light] #hd:is(.fix,.solid,:has(.ni.sub:not(.x):hover),:has(.ni.sub:not(.x):focus-within),:has(.nv.open)) .logo img{filter:brightness(.18) contrast(1.2)}
+[data-theme=light] #hd .logo picture::after,[data-theme=light] .msh .logo picture::after{opacity:.75}
+/* 2. main action buttons: a thin line of light crosses them every few seconds, like a brushed metal plate */
+:where(.btn){position:relative;overflow:hidden;isolation:isolate}
+.btn:not(.t,.s,.pp .btn,.rc .btn,.svc .btn,.fpc .btn)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(110deg,transparent 0%,transparent 36%,rgba(0,0,0,.07) 45%,rgba(255,255,255,.55) 50%,rgba(0,0,0,.07) 55%,transparent 64%,transparent 100%) no-repeat;
+  background-size:300% 100%;background-position:120% 0;animation:btn-sheen 5.5s cubic-bezier(.4,0,.25,1) 1.5s infinite}
+@keyframes btn-sheen{0%{background-position:120% 0}28%,100%{background-position:-20% 0}}
+/* 3. big titles in polished silver; light runs across them once when the page opens */
+:is(.hero,.pjh,.plh,.dvh,.geh,.gdh,.ah,main) h1{background:linear-gradient(110deg,transparent 0%,transparent 40%,rgba(255,255,255,.95) 50%,transparent 60%,transparent 100%) no-repeat,var(--silver-t);
+  background-size:300% 100%,100% 100%;background-position:120% 0,0 0;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+  animation:title-shine 2.6s cubic-bezier(.4,0,.25,1) .9s both}
+.hero h1{text-shadow:none;filter:drop-shadow(0 2px 18px rgba(0,0,0,.35));animation:h-rise 1.3s var(--ease) both,title-shine 2.6s cubic-bezier(.4,0,.25,1) .9s both}
+@keyframes title-shine{from{background-position:120% 0,0 0}to{background-position:-20% 0,0 0}}
+/* 5. figures (years, agents, prices, project counts) in silver; they count up when they come into view (/js/theme-3.js) */
+.st b,.gfig b{background:var(--silver-t);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;font-variant-numeric:tabular-nums}
+/* 4. cards: a thin silver frame on mouse-over */
+:root{--silver-t:linear-gradient(100deg,#ffffff 0%,#e6e6ea 30%,#b4b4bb 50%,#f4f4f6 70%,#cdcdd2 100%);--card:#000;--metal:linear-gradient(135deg,#f5f5f6 0%,#8c8c92 30%,#ececee 55%,#6a6a70 80%,#cfcfd3 100%)}
+[data-theme=light]{--silver-t:linear-gradient(100deg,#141416 0%,#3c3c42 30%,#6e6e76 50%,#2a2a2e 70%,#4a4a50 100%);--card:#fff;--metal:linear-gradient(135deg,#2a2a2e 0%,#9a9aa0 30%,#3a3a40 55%,#b6b6bb 80%,#1c1c1f 100%)}
+[data-theme=light] :is(footer,.sell,.bn,.bn2,.cf,.hero,.pjh,.geh){--silver-t:linear-gradient(100deg,#ffffff 0%,#e6e6ea 30%,#b4b4bb 50%,#f4f4f6 70%,#cdcdd2 100%)}
+@media (hover:hover){:is(.pc,.ps a,.dlb):hover{border-color:transparent!important;background:linear-gradient(var(--card),var(--card)) padding-box,var(--metal) border-box}}
+/* 6. sections are parted by a fine silver line that fades out at both ends */
+main>.sec+.sec{border-top:1px solid transparent;border-image:linear-gradient(90deg,transparent 0%,rgba(140,140,146,.55) 25%,rgba(236,236,238,.75) 50%,rgba(140,140,146,.55) 75%,transparent 100%) 1}
+[data-theme=light] main>.sec+.sec{border-image:linear-gradient(90deg,transparent 0%,rgba(60,60,66,.25) 25%,rgba(20,20,22,.45) 50%,rgba(60,60,66,.25) 75%,transparent 100%) 1}
+@media (prefers-reduced-motion:reduce){.logo picture::after,.btn::after{animation:none!important;opacity:0}:is(.hero,.pjh,.plh,.dvh,.geh,.gdh,.ah,main) h1{animation:none!important;background-position:-20% 0,0 0}}
