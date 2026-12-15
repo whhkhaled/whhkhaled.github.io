@@ -1042,7 +1042,7 @@ section.lf{background:rgba(255,255,255,.04)}
 .pgr,.pgr.m{gap:0}
 .pgr i{box-sizing:content-box;border:8px solid transparent;background-clip:padding-box}
 /* cookie bar: animate opacity/transform only (compositor), visibility switches at the end */
-.ckb{transition:opacity .3s,transform .3s}
+.ckb{transition:opacity .3s,transform .3s,visibility 0s .3s}.ckb.on{transition-delay:0s}
 /* Arabic pages: system Arabic fonts after Manrope (Latin names keep Manrope), no letter-spacing (it breaks joined letters) */
 :is([lang=ar],[lang=fa]) :is(body,button,input,select,textarea){font-family:Manrope,'SF Arabic','Geeza Pro','Noto Sans Arabic','Segoe UI',Tahoma,sans-serif}
 :is([lang=ar],[lang=fa]) *{letter-spacing:0!important}
@@ -1147,7 +1147,7 @@ header{view-transition-name:site-header}
 .hero h1{animation:h-rise 1.3s var(--ease) both}
 @keyframes h-rise{from{transform:translateY(28px)}}
 .hero .badge,.hero .sub,.hero .srch,.hero .act{animation:h-in 1.2s var(--ease) .15s both}
-.hero .sub{animation-delay:.25s}.hero .srch{animation-delay:.35s}
+.hero .sub{animation:h-rise 1.2s var(--ease) .1s both}/* the line Google times as the main content: moves in, never starts hidden */.hero .srch{animation-delay:.35s}
 .hero .act{animation-delay:calc(.4s + var(--i,0)*.08s)}
 .hero .act:nth-child(2){--i:1}.hero .act:nth-child(3){--i:2}.hero .act:nth-child(4){--i:3}.hero .act:nth-child(5){--i:4}
 @keyframes h-in{from{opacity:0;transform:translateY(22px)}}
@@ -1376,7 +1376,7 @@ html.thx *,html.thx *::before,html.thx *::after{transition:background-color .35s
   animation:title-shine 2.6s cubic-bezier(.4,0,.25,1) .9s both}
 .hero h1{text-shadow:none;filter:drop-shadow(0 2px 18px rgba(0,0,0,.35));animation:h-rise 1.3s var(--ease) both,title-shine 2.6s cubic-bezier(.4,0,.25,1) .9s both}
 @keyframes title-shine{from{background-position:120% 0,0 0}to{background-position:-20% 0,0 0}}
-/* 5. figures (years, agents, prices, project counts) in silver; they count up when they come into view (/js/theme-3.js) */
+/* 5. figures (years, agents, prices, project counts) in silver; they count up when they come into view (/js/theme-4.js) */
 .st b,.gfig b{background:var(--silver-t);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;font-variant-numeric:tabular-nums}
 /* 4. cards: a thin silver frame on mouse-over */
 :root{--silver-t:linear-gradient(100deg,#ffffff 0%,#e6e6ea 30%,#b4b4bb 50%,#f4f4f6 70%,#cdcdd2 100%);--card:#000;--metal:linear-gradient(135deg,#f5f5f6 0%,#8c8c92 30%,#ececee 55%,#6a6a70 80%,#cfcfd3 100%)}
@@ -1387,6 +1387,11 @@ html.thx *,html.thx *::before,html.thx *::after{transition:background-color .35s
 main>.sec+.sec{border-top:1px solid transparent;border-image:linear-gradient(90deg,transparent 0%,rgba(140,140,146,.55) 25%,rgba(236,236,238,.75) 50%,rgba(140,140,146,.55) 75%,transparent 100%) 1}
 [data-theme=light] main>.sec+.sec{border-image:linear-gradient(90deg,transparent 0%,rgba(60,60,66,.25) 25%,rgba(20,20,22,.45) 50%,rgba(60,60,66,.25) 75%,transparent 100%) 1}
 @media (prefers-reduced-motion:reduce){.logo picture::after,.btn::after{animation:none!important;opacity:0}:is(.hero,.pjh,.plh,.dvh,.geh,.gdh,.ah,main) h1{animation:none!important;background-position:-20% 0,0 0}}
+/* audit 2026-12-16: map hint clear of the zoom buttons, map credit wraps instead of running off the map,
+   the disabled "Previous" readable in light mode */
+.mhint{inset-inline-start:58px;max-width:calc(100% - 70px)}
+.leaflet-control-attribution{max-width:calc(100% - 24px);white-space:normal;font-size:10px;line-height:1.3}
+[data-theme=light] .pnav .off{opacity:.6}
 /* Area and developer guides (/areas/..., /developers/<dev>/). Sizes measured on the reference site at 1440 px;
    colours are ours (black, white buttons). Loaded only by the guide views. */
 main .sh>div>h2{margin:0}

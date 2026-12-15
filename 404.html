@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; font-src 'self'; img-src 'self' data: blob: https://server.arcgisonline.com https://cdnjs.cloudflare.com; media-src 'self'; frame-src https://www.google.com; connect-src 'self' https://broker-activation.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'inline-speculation-rules'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://server.arcgisonline.com; media-src 'self'; frame-src https://www.google.com; connect-src 'self' https://broker-activation.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found | X Plus Properties</title>
@@ -11,7 +11,7 @@
 
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#000000">
-<script src="/js/theme-3.js"></script>
+<script src="/js/theme-4.js"></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="X Plus Properties">
 <meta property="og:title" content="Page not found | X Plus Properties">
@@ -37,6 +37,7 @@
 <link rel="preload" href="/fonts/manrope-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/manrope-500.woff2" as="font" type="font/woff2" crossorigin>
 
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.*"}},{"not":{"selector_matches":"[target=_blank],[download],[data-no-prerender]"}}]},"eagerness":"moderate"}]}</script>
 
 <style>@font-face{font-family:'Manrope';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/manrope-400.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'Manrope';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/manrope-500.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -1082,7 +1083,7 @@ section.lf{background:rgba(255,255,255,.04)}
 .pgr,.pgr.m{gap:0}
 .pgr i{box-sizing:content-box;border:8px solid transparent;background-clip:padding-box}
 /* cookie bar: animate opacity/transform only (compositor), visibility switches at the end */
-.ckb{transition:opacity .3s,transform .3s}
+.ckb{transition:opacity .3s,transform .3s,visibility 0s .3s}.ckb.on{transition-delay:0s}
 /* Arabic pages: system Arabic fonts after Manrope (Latin names keep Manrope), no letter-spacing (it breaks joined letters) */
 :is([lang=ar],[lang=fa]) :is(body,button,input,select,textarea){font-family:Manrope,'SF Arabic','Geeza Pro','Noto Sans Arabic','Segoe UI',Tahoma,sans-serif}
 :is([lang=ar],[lang=fa]) *{letter-spacing:0!important}
@@ -1187,7 +1188,7 @@ header{view-transition-name:site-header}
 .hero h1{animation:h-rise 1.3s var(--ease) both}
 @keyframes h-rise{from{transform:translateY(28px)}}
 .hero .badge,.hero .sub,.hero .srch,.hero .act{animation:h-in 1.2s var(--ease) .15s both}
-.hero .sub{animation-delay:.25s}.hero .srch{animation-delay:.35s}
+.hero .sub{animation:h-rise 1.2s var(--ease) .1s both}/* the line Google times as the main content: moves in, never starts hidden */.hero .srch{animation-delay:.35s}
 .hero .act{animation-delay:calc(.4s + var(--i,0)*.08s)}
 .hero .act:nth-child(2){--i:1}.hero .act:nth-child(3){--i:2}.hero .act:nth-child(4){--i:3}.hero .act:nth-child(5){--i:4}
 @keyframes h-in{from{opacity:0;transform:translateY(22px)}}
@@ -1416,7 +1417,7 @@ html.thx *,html.thx *::before,html.thx *::after{transition:background-color .35s
   animation:title-shine 2.6s cubic-bezier(.4,0,.25,1) .9s both}
 .hero h1{text-shadow:none;filter:drop-shadow(0 2px 18px rgba(0,0,0,.35));animation:h-rise 1.3s var(--ease) both,title-shine 2.6s cubic-bezier(.4,0,.25,1) .9s both}
 @keyframes title-shine{from{background-position:120% 0,0 0}to{background-position:-20% 0,0 0}}
-/* 5. figures (years, agents, prices, project counts) in silver; they count up when they come into view (/js/theme-3.js) */
+/* 5. figures (years, agents, prices, project counts) in silver; they count up when they come into view (/js/theme-4.js) */
 .st b,.gfig b{background:var(--silver-t);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;font-variant-numeric:tabular-nums}
 /* 4. cards: a thin silver frame on mouse-over */
 :root{--silver-t:linear-gradient(100deg,#ffffff 0%,#e6e6ea 30%,#b4b4bb 50%,#f4f4f6 70%,#cdcdd2 100%);--card:#000;--metal:linear-gradient(135deg,#f5f5f6 0%,#8c8c92 30%,#ececee 55%,#6a6a70 80%,#cfcfd3 100%)}
@@ -1427,6 +1428,11 @@ html.thx *,html.thx *::before,html.thx *::after{transition:background-color .35s
 main>.sec+.sec{border-top:1px solid transparent;border-image:linear-gradient(90deg,transparent 0%,rgba(140,140,146,.55) 25%,rgba(236,236,238,.75) 50%,rgba(140,140,146,.55) 75%,transparent 100%) 1}
 [data-theme=light] main>.sec+.sec{border-image:linear-gradient(90deg,transparent 0%,rgba(60,60,66,.25) 25%,rgba(20,20,22,.45) 50%,rgba(60,60,66,.25) 75%,transparent 100%) 1}
 @media (prefers-reduced-motion:reduce){.logo picture::after,.btn::after{animation:none!important;opacity:0}:is(.hero,.pjh,.plh,.dvh,.geh,.gdh,.ah,main) h1{animation:none!important;background-position:-20% 0,0 0}}
+/* audit 2026-12-16: map hint clear of the zoom buttons, map credit wraps instead of running off the map,
+   the disabled "Previous" readable in light mode */
+.mhint{inset-inline-start:58px;max-width:calc(100% - 70px)}
+.leaflet-control-attribution{max-width:calc(100% - 24px);white-space:normal;font-size:10px;line-height:1.3}
+[data-theme=light] .pnav .off{opacity:.6}
 </style><link rel="modulepreload" href="/_astro/urls.GIAenIrx.js"><link rel="modulepreload" href="/_astro/site.ByoZ2pWE.js"><link rel="modulepreload" href="/_astro/media.BqRDc6LY.js"></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -1459,11 +1465,11 @@ main>.sec+.sec{border-top:1px solid transparent;border-image:linear-gradient(90d
   <p class="disc">Disclaimer: prices, payment plans, handover dates and availability are indicative, set by the developer and subject to change without notice. Images are for illustration. Please confirm all details with an advisor before you buy.</p>
 </div></footer>
 <a class="fcall" href="tel:+971562000720" aria-label="Call us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg></a><a class="wa" href="https://wa.me/971562000720?text=Hello%2C%20I%20would%20like%20advice%20on%20Dubai%20off-plan%20property." aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2m0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2m4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3"></path></svg><span>WhatsApp</span></a>
-<style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script defer src="/_astro/inline-0a56b81b01.js"></script><script defer src="/_astro/inline-53b6bbda82.js"></script><astro-island uid="27JMaO" component-url="/_astro/LeadModal.HLLTTK8s.js" component-export="default" renderer-url="/_astro/client.KNq65Pbg.js" props="{&quot;project&quot;:[0,&quot;&quot;]}" ssr client="on" opts="{&quot;name&quot;:&quot;LeadModal&quot;,&quot;value&quot;:&quot;lead&quot;}" await-children><div id="lmo" class="lm-o"><div role="dialog" aria-modal="true" aria-labelledby="lmt" class="xlm"><div class="lm-h"><span id="lmk">Consultation</span><button type="button" aria-label="Close" class="lm-x"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div><div class="lm-in"><div id="lmimg" class="lm-img"></div><div class="lm-b"><div class="lm-ag"><img loading="lazy" src="/brand/logo-ig-150.jpg" alt width="56" height="56"/><div><b>Khaled Alshayeb</b><span>Founder, Off-Plan Advisor</span></div></div><h3 id="lmt"></h3><p id="lmd"></p><form id="lmf" novalidate class="lm-f"><div class="r2"><input type="text" name="name" placeholder="Your name" autocomplete="name" aria-label="Your name"/><input type="email" name="email" inputmode="email" placeholder="you@company.com" autocomplete="email" aria-label="Email"/></div><div class="lm-tel"><select name="cc" aria-label="Country code"><option value="+971">AE +971</option></select><input type="tel" name="phone" placeholder="50 123 4567" autocomplete="tel" aria-label="Phone number"/></div><label class="ck"><input type="checkbox" name="ok"/>I agree to receive information about offers, deals and services from X Plus Properties (optional)</label><button type="submit" id="lmbtn" class="btn">Check Availability</button><p class="fine">We use these details only to contact you about your request. See our <a href="/privacy-policy/" style="text-decoration:underline;">Privacy Policy</a>.</p><p id="lmerr" role="alert" class="lm-err"></p></form><div id="lmok" hidden class="lm-ok"><h3>Thank you<span id="lmn"></span></h3><p>Your request is ready. Send it on WhatsApp and Khaled will reply to you directly.</p><a id="lmwa" target="_blank" rel="noopener" class="btn">Send on WhatsApp</a></div><div class="lm-or"><span>OR</span></div><p class="lm-c">Prefer direct contact? Chat with us on <a href="https://wa.me/971562000720?text=Hello%2C%20I%20would%20like%20advice%20on%20Dubai%20off-plan%20property." target="_blank" rel="noopener">WhatsApp</a></p></div></div></div></div><!--astro:end--></astro-island>
+<style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script defer src="/_astro/inline-eb53941c61.js"></script><script defer src="/_astro/inline-53b6bbda82.js"></script><astro-island uid="27JMaO" component-url="/_astro/LeadModal.HLLTTK8s.js" component-export="default" renderer-url="/_astro/client.KNq65Pbg.js" props="{&quot;project&quot;:[0,&quot;&quot;]}" ssr client="on" opts="{&quot;name&quot;:&quot;LeadModal&quot;,&quot;value&quot;:&quot;lead&quot;}" await-children><div id="lmo" class="lm-o"><div role="dialog" aria-modal="true" aria-labelledby="lmt" class="xlm"><div class="lm-h"><span id="lmk">Consultation</span><button type="button" aria-label="Close" class="lm-x"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div><div class="lm-in"><div id="lmimg" class="lm-img"></div><div class="lm-b"><div class="lm-ag"><img loading="lazy" src="/brand/logo-ig-150.jpg" alt width="56" height="56"/><div><b>Khaled Alshayeb</b><span>Founder, Off-Plan Advisor</span></div></div><h3 id="lmt"></h3><p id="lmd"></p><form id="lmf" novalidate class="lm-f"><div class="r2"><input type="text" name="name" placeholder="Your name" autocomplete="name" aria-label="Your name"/><input type="email" name="email" inputmode="email" placeholder="you@company.com" autocomplete="email" aria-label="Email"/></div><div class="lm-tel"><select name="cc" aria-label="Country code"><option value="+971">AE +971</option></select><input type="tel" name="phone" placeholder="50 123 4567" autocomplete="tel" aria-label="Phone number"/></div><label class="ck"><input type="checkbox" name="ok"/>I agree to receive information about offers, deals and services from X Plus Properties (optional)</label><button type="submit" id="lmbtn" class="btn">Check Availability</button><p class="fine">We use these details only to contact you about your request. See our <a href="/privacy-policy/" style="text-decoration:underline;">Privacy Policy</a>.</p><p id="lmerr" role="alert" class="lm-err"></p></form><div id="lmok" hidden class="lm-ok"><h3>Thank you<span id="lmn"></span></h3><p>Your request is ready. Send it on WhatsApp and Khaled will reply to you directly.</p><a id="lmwa" target="_blank" rel="noopener" class="btn">Send on WhatsApp</a></div><div class="lm-or"><span>OR</span></div><p class="lm-c">Prefer direct contact? Chat with us on <a href="https://wa.me/971562000720?text=Hello%2C%20I%20would%20like%20advice%20on%20Dubai%20off-plan%20property." target="_blank" rel="noopener">WhatsApp</a></p></div></div></div></div><!--astro:end--></astro-island>
 
 <span id="gwhint" class="sr">Use the left and right arrow keys to browse the photos</span>
 <div id="ckb" role="region" aria-label="Privacy" class="ckb"><b>We value your privacy</b><p>This site keeps only essential settings in your browser, such as this choice. Nothing is shared with advertisers. Saved for six months.</p><div><button type="button" data-ck="0" class="btn t">Reject all</button><button type="button" data-ck="1" class="btn">Accept all</button></div></div>
 <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.B_Oe6NdI.js"></script>
-<script type="module" src="/_astro/Base.astro_astro_type_script_index_1_lang.B1_9ppXz.js"></script>
+<script type="module" src="/_astro/Base.astro_astro_type_script_index_1_lang.Cc8oGq0i.js"></script>
 </body>
 </html>
