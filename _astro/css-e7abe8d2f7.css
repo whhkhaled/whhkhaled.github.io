@@ -175,7 +175,7 @@ form .btn{width:100%}
 /* footer */
 footer{background:#0f0f11;color:#fff;padding:64px 0 32px;border-top:1px solid var(--line)}
 .fg{display:grid;grid-template-columns:1.6fr repeat(3,minmax(0,1fr));gap:32px}
-.fg h3{font-size:18px;font-weight:500;margin:0 0 16px}
+.fg .fh{font-size:18px;font-weight:500;margin:0 0 16px}
 .fg a{display:block;font-size:15px;opacity:.68;padding:6px 0}
 .fg a:hover{opacity:1}
 .fa{font-size:14px;opacity:.68;margin:14px 0 18px;line-height:1.6}
@@ -267,13 +267,13 @@ form input[type=text],form input[type=email],.tel{height:48px;border-radius:0;bo
 .who{inset-inline-start:32px;bottom:78px}.who b{font-size:20px;font-weight:500;max-width:220px}.who span{font-size:16px}
 footer{padding:32px 0}
 .fg{grid-template-columns:minmax(0,462px) repeat(3,minmax(0,270px));gap:40px}
-.fg h3{font-size:20px;font-weight:400;line-height:1.3;margin:0 0 24px}
-.fg h3+a,.fg a{font-size:14px;line-height:17px;opacity:1;color:rgba(255,255,255,.72);padding:6px 0;margin-bottom:4px}
-.fg h3+a{margin-top:-6px}
+.fg .fh{font-size:20px;font-weight:400;line-height:1.3;margin:0 0 24px}
+.fg .fh+a,.fg a{font-size:14px;line-height:17px;opacity:1;color:rgba(255,255,255,.72);padding:6px 0;margin-bottom:4px}
+.fg .fh+a{margin-top:-6px}
 .fg .fa a{display:inline-block;padding:6px 0;margin:0;font-size:inherit;line-height:20px;color:inherit}.fg .fa a:hover{color:#fff}
 .gw .dts span{position:relative}.gw .dts span::after{content:"";position:absolute;inset:-8px}
 .fg a:hover{color:#fff}
-.fg h3.gap{margin-top:48px}
+.fg .fh.gap{margin-top:48px}
 .fa{font-size:14px;line-height:20px;opacity:1;color:rgba(255,255,255,.72);margin:20px 0 24px}
 .soc a{margin:0;color:#fff}
 /* exact pass 3: positions measured against the reference at 1440 */
@@ -457,7 +457,7 @@ h2{font-size:36px;line-height:1.1}
 .bub{top:auto;bottom:90px;inset-inline-start:16px;font-size:14px;max-width:210px}.who{inset-inline-start:16px;bottom:20px}.who b{font-size:18px}
 .fg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 32px}
 .fg>div:first-child{grid-column:1/-1}
-.fg h3{font-size:18px}
+.fg .fh{font-size:18px}
 #ar{grid-auto-columns:400px}#ar{grid-auto-columns:343px}
 .fb{grid-template-columns:minmax(0,1fr);gap:12px}
 .wa{inset-inline-start:12px;inset-inline-end:12px;bottom:12px;width:auto;height:52px;border-radius:12px;display:flex;gap:10px;justify-content:center;align-items:center;font-weight:600;font-size:16px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
