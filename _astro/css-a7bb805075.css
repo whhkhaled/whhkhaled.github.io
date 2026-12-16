@@ -1320,8 +1320,8 @@ html.thx *,html.thx *::before,html.thx *::after{transition:background-color .35s
 /* 5. figures (years, agents, prices, project counts) in silver; they count up when they come into view (/js/theme-4.js) */
 .st b,.gfig b{background:var(--silver-t);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;font-variant-numeric:tabular-nums}
 /* 4. cards: a thin silver frame on mouse-over */
-:root{--silver-t:linear-gradient(100deg,#ffffff 0%,#e6e6ea 30%,#b4b4bb 50%,#f4f4f6 70%,#cdcdd2 100%);--card:#000;--metal:linear-gradient(135deg,#f5f5f6 0%,#8c8c92 30%,#ececee 55%,#6a6a70 80%,#cfcfd3 100%)}
-[data-theme=light]{--silver-t:linear-gradient(100deg,#141416 0%,#3c3c42 30%,#6e6e76 50%,#2a2a2e 70%,#4a4a50 100%);--card:#fff;--metal:linear-gradient(135deg,#2a2a2e 0%,#9a9aa0 30%,#3a3a40 55%,#b6b6bb 80%,#1c1c1f 100%)}
+:root{--silver-t:linear-gradient(100deg,#ffffff 0%,#e6e6ea 30%,#b4b4bb 50%,#f4f4f6 70%,#cdcdd2 100%);--card:#000;--metal:linear-gradient(135deg,#f5f5f6 0%,#8c8c92 30%,#ececee 55%,#6a6a70 80%,#cfcfd3 100%);--metal-st:#f5f5f6 0%,#8c8c92 30%,#ececee 55%,#6a6a70 80%,#cfcfd3 100%}
+[data-theme=light]{--silver-t:linear-gradient(100deg,#141416 0%,#3c3c42 30%,#6e6e76 50%,#2a2a2e 70%,#4a4a50 100%);--card:#fff;--metal:linear-gradient(135deg,#2a2a2e 0%,#9a9aa0 30%,#3a3a40 55%,#b6b6bb 80%,#1c1c1f 100%);--metal-st:#2a2a2e 0%,#9a9aa0 30%,#3a3a40 55%,#b6b6bb 80%,#1c1c1f 100%}
 [data-theme=light] :is(footer,.sell,.bn,.bn2,.cf,.hero,.pjh,.geh){--silver-t:linear-gradient(100deg,#ffffff 0%,#e6e6ea 30%,#b4b4bb 50%,#f4f4f6 70%,#cdcdd2 100%)}
 @media (hover:hover){:is(.pc,.ps a,.dlb):hover{border-color:transparent!important;background:linear-gradient(var(--card),var(--card)) padding-box,var(--metal) border-box}}
 /* 6. sections are parted by a fine silver line that fades out at both ends */
@@ -1333,3 +1333,54 @@ main>.sec+.sec{border-top:1px solid transparent;border-image:linear-gradient(90d
 .mhint{inset-inline-start:58px;max-width:calc(100% - 70px)}
 .leaflet-control-attribution{max-width:calc(100% - 24px);white-space:normal;font-size:10px;line-height:1.3}
 [data-theme=light] .pnav .off{opacity:.6}
+
+/* ===== MOTION PASS (2026-12-16): quiet movement, no glow; everything stops with reduced motion ===== */
+@media (prefers-reduced-motion:no-preference){
+/* 1. a project card's photo grows into the project page's main photo */
+.pjh>img{view-transition-name:pj-photo}
+::view-transition-group(pj-photo){animation-duration:.6s;animation-timing-function:cubic-bezier(.4,0,.2,1)}
+::view-transition-old(pj-photo),::view-transition-new(pj-photo){height:100%;object-fit:cover;overflow:hidden}
+/* 2. light / dark: the new theme opens as a circle from the switch (/js/theme-5.js) */
+html.vtt::view-transition-old(root),html.vtt::view-transition-new(root){animation:none;mix-blend-mode:normal}
+html.vtt header{view-transition-name:none}
+/* 3. home: the city moves slower than the page, the hero text leaves softly */
+@supports (animation-timeline:scroll()){
+.hero>.ph{animation:hero-par linear both;animation-timeline:scroll(root);animation-range:0 100vh}
+.hero .hc{animation:hero-out linear both;animation-timeline:scroll(root);animation-range:10vh 80vh}
+@keyframes hero-par{to{translate:0 28vh}}
+@keyframes hero-out{to{opacity:0;translate:0 -5vh}}
+/* 9. reading line under the menu on guides and project pages */
+:root:has(.pjh,.gld) #hd::after{content:"";position:absolute;inset-inline-start:0;inset-inline-end:0;bottom:-1px;height:2px;background:var(--silver-t);transform-origin:0 50%;transform:scaleX(0);animation:rd-line linear both;animation-timeline:scroll(root);pointer-events:none}
+[dir=rtl]:root:has(.pjh,.gld) #hd::after{transform-origin:100% 50%}
+@keyframes rd-line{to{transform:scaleX(1)}}
+}
+/* 4. photos still on their way: a slow silver sweep, then a soft fade in (/js/fx-1.js marks them) */
+img.ldg{background:linear-gradient(100deg,rgba(128,128,134,.10) 30%,rgba(200,200,206,.20) 50%,rgba(128,128,134,.10) 70%);background-size:220% 100%;animation:img-wait 1.6s linear infinite}
+img.ldd{animation:img-in .6s ease both}
+@keyframes img-wait{from{background-position:120% 0}to{background-position:-20% 0}}
+@keyframes img-in{from{opacity:0}}
+/* 5. section titles: the words rise one after another from under a hidden line */
+.wd{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.12em;margin-bottom:-.12em}
+.wd>span{display:inline-block;translate:0 105%;transition:translate .9s cubic-bezier(.2,.7,.2,1) calc(var(--i,0)*70ms)}
+.wdx .wd>span{translate:0 0}
+/* 6. cards lean a little toward the mouse; the silver frame turns with it */
+@media (hover:hover) and (pointer:fine){
+.pc{transition:border-color .5s var(--ease),transform .6s var(--ease)}
+.pc.tl{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:border-color .5s var(--ease),transform .15s linear}
+.pc.tl:hover{background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(var(--ma,135deg),var(--metal-st)) border-box}
+/* 11. arrows inside buttons step forward */
+.btn svg{transition:translate .35s var(--ease)}
+.btn:hover svg{translate:3px 0}
+[dir=rtl] .btn:hover svg{translate:-3px 0}
+}
+/* 8. the big project photo zooms in very slowly while you read */
+.pjh>img{animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{to{scale:1.07}}
+/* 12. map pins drop in one after another */
+.leaflet-marker-pane :is(.pmk,.mk2,.gpin){animation:pin-drop .6s cubic-bezier(.2,.7,.2,1) both}
+.leaflet-marker-pane>:nth-child(2) :is(.mk2,.gpin){animation-delay:.05s}.leaflet-marker-pane>:nth-child(3) :is(.mk2,.gpin){animation-delay:.1s}
+.leaflet-marker-pane>:nth-child(4) :is(.mk2,.gpin){animation-delay:.15s}.leaflet-marker-pane>:nth-child(5) :is(.mk2,.gpin){animation-delay:.2s}
+.leaflet-marker-pane>:nth-child(6) :is(.mk2,.gpin){animation-delay:.25s}.leaflet-marker-pane>:nth-child(7) :is(.mk2,.gpin){animation-delay:.3s}
+.leaflet-marker-pane>:nth-child(8) :is(.mk2,.gpin){animation-delay:.35s}.leaflet-marker-pane>:nth-child(n+9) :is(.mk2,.gpin){animation-delay:.4s}
+@keyframes pin-drop{from{translate:0 -16px;opacity:0}}
+}
