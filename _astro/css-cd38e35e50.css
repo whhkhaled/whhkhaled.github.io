@@ -916,7 +916,7 @@ body{overflow-x:clip}
 @media(max-width:900px){.cf{padding-top:360px}#cfi{height:480px!important}.cf .pan{background:linear-gradient(to bottom,rgba(11,11,12,0),rgba(11,11,12,.92) 120px,#0b0b0c)}}
 
 /* ===== Reference layout (2026-12-05) in our own colors: top shade, hero box sizes, floating call + WhatsApp.
-   Colors stay black on purpose (Khaled's choice); everything else follows the reference. ===== */
+   Colors stay black on purpose (owner's choice); everything else follows the reference. ===== */
 :root{--blue:var(--ink)}
 .kvl a{color:var(--blue);text-decoration:none}
 @media(min-width:901px){.fpr{grid-auto-columns:calc((100% - 16px)/2)}}
@@ -1551,3 +1551,6 @@ main .sh>div>h2{margin:0}
 .mk-s li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:4px 12px;padding:16px 0;border-bottom:1px solid var(--line)}
 .mk-s li::before{content:counter(s);grid-row:span 2;font-weight:500}
 .mk-s span{color:var(--mute);line-height:1.5}
+
+.mk .mk-more a{text-decoration:underline;text-underline-offset:3px}
+.mk .mk-more a:hover{opacity:.7}
