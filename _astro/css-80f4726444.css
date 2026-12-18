@@ -1392,6 +1392,7 @@ img.ldd{animation:img-in .6s ease both}
 .pj-l a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .pj-l a:hover{opacity:.7}
 .pj-hubs{padding-top:0}
+.arb p a{color:inherit;text-decoration:underline;text-underline-offset:3px}.arb p a:hover{opacity:.75}
 .um-u,.um-n{color:var(--mute);font-size:14px;margin:8px 0 20px}
 .um-t{overflow-x:auto}
 .um-t table{width:100%;border-collapse:collapse;font-size:16px;min-width:760px}

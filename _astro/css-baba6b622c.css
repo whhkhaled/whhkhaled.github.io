@@ -1392,6 +1392,7 @@ img.ldd{animation:img-in .6s ease both}
 .pj-l a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .pj-l a:hover{opacity:.7}
 .pj-hubs{padding-top:0}
+.arb p a{color:inherit;text-decoration:underline;text-underline-offset:3px}.arb p a:hover{opacity:.75}
 /* Area and developer guides (/areas/..., /developers/<dev>/). Sizes measured on the reference site at 1440 px;
    colours are ours (black, white buttons). Loaded only by the guide views. */
 main .sh>div>h2{margin:0}
