@@ -707,6 +707,7 @@ header.solid{background:#0b0b0c}
 .fq details{border-bottom:1px solid var(--line);padding:24px 0}
 .fq summary{list-style:none;cursor:pointer;font-size:20px;font-weight:500;display:flex;justify-content:space-between;gap:20px}
 .fq summary::-webkit-details-marker{display:none}
+.fq summary h3{font:inherit;margin:0;letter-spacing:inherit}
 .fq summary::after{content:"+";font-weight:400;opacity:.6}
 .fq details[open] summary::after{content:"\2212"}
 .fq details p{color:var(--mute);margin-top:16px;max-width:1100px;line-height:1.5}
