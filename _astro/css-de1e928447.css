@@ -1557,3 +1557,5 @@ main .sh>div>h2{margin:0}
 
 .mk .mk-more a{text-decoration:underline;text-underline-offset:3px}
 .mk .mk-more a:hover{opacity:.7}
+
+.gxl{margin:18px 0 0;font-size:15px;color:var(--mute)}.gxl a{color:inherit;text-decoration:underline;text-underline-offset:3px}.gxl a:hover{color:var(--ink,#000)}
