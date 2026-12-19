@@ -1342,7 +1342,7 @@ main>.sec+.sec{border-top:1px solid transparent;border-image:linear-gradient(90d
 .pjh>img{view-transition-name:pj-photo}
 ::view-transition-group(pj-photo){animation-duration:.6s;animation-timing-function:cubic-bezier(.4,0,.2,1)}
 ::view-transition-old(pj-photo),::view-transition-new(pj-photo){height:100%;object-fit:cover;overflow:hidden}
-/* 2. light / dark: the new theme opens as a circle from the switch (/js/theme-6.js) */
+/* 2. light / dark: the new theme opens as a circle from the switch (/js/theme-7.js, minified from theme-6.js) */
 html.vtt::view-transition-old(root),html.vtt::view-transition-new(root){animation:none;mix-blend-mode:normal}
 html.vtt header{view-transition-name:none}
 /* 3. home: the city moves slower than the page, the hero text leaves softly */
@@ -1599,7 +1599,7 @@ html{scroll-padding-top:16px}
 .arb h2{scroll-margin-top:20px}
 .art{top:24px}
 :root:has(.pjh,.gld) #hd::after{position:fixed;top:0;bottom:auto;z-index:31}
-/* light/dark switch freeze (2026-12-19): while the circle opens (html.vtt, /js/theme-6.js) the page holds still, so the
+/* light/dark switch freeze (2026-12-19): while the circle opens (html.vtt, /js/theme-7.js) the page holds still, so the
    browser animates one finished picture instead of redrawing the whole page every frame (colour fades on every element,
    photo zoom, shines, loading sweeps under the glass blurs) and the project photo is not lifted out as a second layer.
    Without view transitions (html.tt) the colours switch in one frame. Nothing changes once the switch is done. */
@@ -1703,3 +1703,12 @@ html{background:#0f0f11}
 .sn{top:16px;inset-inline-start:16px;inset-inline-end:16px;border-radius:12px;border-width:1px;padding:4px;box-shadow:0 4px 16px rgba(0,0,0,.12);transition:opacity .2s,visibility .2s,transform .2s,top .25s var(--ease,ease)}
 .hd-up .sn{top:68px}
 }
+/* developer logo rows run edge to edge on both sides (owner 2026-12-19: they were cut on the left at the page margin) */
+.dv{width:100vw;max-width:none;margin-inline-start:calc(50% - 50vw);margin-inline-end:calc(50% - 50vw)}
+/* projects of the month: Explore button names the project (Semrush non-descriptive anchors 2026-12-19). Both buttons
+   share the row; a name too long for its half moves the Explore button to a full-width row, and its text may wrap */
+.pm .two{flex-wrap:wrap}.pm .two .btn{flex:1 0 225px;width:auto}
+.pm .two .pmx{white-space:normal;text-align:center;height:auto;min-height:48px;line-height:1.25;padding-top:12px;padding-bottom:12px}
+@media(max-width:600px){.pm .two .btn{width:100%}}
+/* about page service cards: "Ask about <service> ›" (was "Learn more"), a long service name wraps inside the button */
+.svc .btn{white-space:normal;text-align:center;height:auto;min-height:48px;line-height:1.25;padding-top:12px;padding-bottom:12px}
