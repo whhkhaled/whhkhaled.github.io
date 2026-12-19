@@ -1668,10 +1668,5 @@ header.fix.up{transform:none}
 /* home on phones (owner 2026-12-19): the first screen also shows the next heading "Off-Plan Projects of the Month";
    hero no longer fills the whole screen, less empty space under the tiles */
 @media(max-width:760px){.hero{height:auto;min-height:calc(100svh - 190px)}.hero .acts{padding-bottom:24px}}
-.um-u,.um-n{color:var(--mute);font-size:14px;margin:8px 0 20px}
-.um-t{overflow-x:auto}
-.um-t table{width:100%;border-collapse:collapse;font-size:16px;min-width:760px}
-.um-t th{text-align:start;font-weight:500;font-size:14px;color:var(--mute);padding-block:12px 12px;padding-inline:0 12px;border-bottom:1px solid var(--line)}
-.um-t td{padding-block:14px 14px;padding-inline:0 12px;border-bottom:1px solid var(--line)}
-.um-t a{color:inherit;text-decoration:underline;text-underline-offset:3px}
-.um-t a:hover{opacity:.7}
+/* no word reveal on section titles (owner 2026-12-19): any old split title shows at once */
+.wd>span{translate:none;transition:none}
