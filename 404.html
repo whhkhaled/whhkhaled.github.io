@@ -1502,6 +1502,47 @@ img.ldd{animation:img-in .6s ease both}
 .flogo{display:inline-block}
 .flogo picture{display:inline-block;width:max-content;line-height:0}
 .flogo img{display:block}
+.abd-c .btn,[data-theme=light] .abd-c .btn{color:#fff}
+/* phone country picker (flag + code, native select on top) */
+.cc{position:relative;display:inline-flex;align-items:center;gap:7px;flex:none;padding-inline-end:12px;margin-inline-end:2px;border-inline-end:1px solid rgba(127,127,127,.3);height:28px;font-weight:600;font-size:15px}
+.cc .fl{width:24px;height:16px;border-radius:3px;background:center/cover no-repeat;box-shadow:0 0 0 1px rgba(127,127,127,.35);flex:none}
+.cc .cv{opacity:.6}
+.cc select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px;border:0}
+.cc:focus-within{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+.cc[data-c=ae] .fl{background-image:url(/img/flags-1/ae.svg)}.cc[data-c=sa] .fl{background-image:url(/img/flags-1/sa.svg)}.cc[data-c=qa] .fl{background-image:url(/img/flags-1/qa.svg)}.cc[data-c=kw] .fl{background-image:url(/img/flags-1/kw.svg)}.cc[data-c=bh] .fl{background-image:url(/img/flags-1/bh.svg)}.cc[data-c=om] .fl{background-image:url(/img/flags-1/om.svg)}.cc[data-c=eg] .fl{background-image:url(/img/flags-1/eg.svg)}.cc[data-c=jo] .fl{background-image:url(/img/flags-1/jo.svg)}.cc[data-c=lb] .fl{background-image:url(/img/flags-1/lb.svg)}.cc[data-c=in] .fl{background-image:url(/img/flags-1/in.svg)}.cc[data-c=pk] .fl{background-image:url(/img/flags-1/pk.svg)}.cc[data-c=gb] .fl{background-image:url(/img/flags-1/gb.svg)}.cc[data-c=ru] .fl{background-image:url(/img/flags-1/ru.svg)}.cc[data-c=de] .fl{background-image:url(/img/flags-1/de.svg)}.cc[data-c=fr] .fl{background-image:url(/img/flags-1/fr.svg)}.cc[data-c=it] .fl{background-image:url(/img/flags-1/it.svg)}.cc[data-c=nl] .fl{background-image:url(/img/flags-1/nl.svg)}.cc[data-c=cn] .fl{background-image:url(/img/flags-1/cn.svg)}.cc[data-c=us] .fl{background-image:url(/img/flags-1/us.svg)}.cc[data-c=ca] .fl{background-image:url(/img/flags-1/ca.svg)}
+/* footer redesign (owner 2026-12-19: footer too big and messy): brand block + one link grid on a shared top line,
+   Properties and Services as two-column lists under one heading, Popular Projects as 4 columns of 5. Rows 32px, headings 18px. */
+footer{padding:56px 0 32px}
+.fx{display:grid;grid-template-columns:232px minmax(0,1.2fr) minmax(0,1.2fr) minmax(0,1.1fr) minmax(0,1fr);column-gap:40px;row-gap:40px;align-items:start}
+.fx-w{grid-column:span 2}
+.fx-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:column;grid-template-rows:repeat(8,auto);column-gap:40px}
+.fx-2.fx-s{grid-template-rows:repeat(4,auto)}
+.fx .fh,.fpp .fh{font-size:18px;font-weight:500;line-height:24px;margin:0 0 8px;color:#fff;letter-spacing:0}
+.fx .fh.gap{margin-top:32px}
+.fx-c a,.fpp-l a{display:block;font-size:15px;line-height:20px;padding:6px 0;margin:0;opacity:1;color:rgba(255,255,255,.68);transition:color .15s}
+.fx-c a:hover,.fpp-l a:hover{color:#fff}
+.fx-b .fa{font-size:15px;line-height:24px;color:rgba(255,255,255,.68);opacity:1;margin:20px 0 20px}
+.fx-b .fa a{display:inline;padding:0;margin:0;color:inherit;transition:color .15s}.fx-b .fa a:hover{color:#fff}
+.fx-b .soc a{transition:border-color .15s}.fx-b .soc a:hover{border-color:rgba(255,255,255,.6)}
+.fpp{margin-top:48px;padding-top:32px;border-top:1px solid rgba(255,255,255,.1)}
+.fpp-l{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:column;grid-template-rows:repeat(5,auto);column-gap:40px}
+.fb{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);margin-top:48px;padding:24px 0 0;font-size:14px;color:rgba(255,255,255,.6);opacity:1}
+.fb a{color:inherit;transition:color .15s}.fb a:hover{color:#fff}
+.disc{margin:24px 0 0;max-width:none;text-align:start}
+@media(max-width:1200px){
+.fx{grid-template-columns:repeat(4,minmax(0,1fr))}
+.fx-b{grid-column:1/-1}
+}
+@media(max-width:760px){
+footer{padding:40px 0 24px}
+.fx{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;row-gap:32px}
+.fx-w{grid-column:1/-1}
+.fx-2{column-gap:24px}
+.fx-c a,.fpp-l a{font-size:14px}
+.fpp{margin-top:40px;padding-top:28px}
+.fpp-l{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(10,auto);column-gap:24px}
+.fb{margin-top:40px;flex-direction:column;align-items:flex-start;gap:8px}
+}
 </style><link rel="modulepreload" href="/_astro/urls.BPUnmDnC.js"><link rel="modulepreload" href="/_astro/site.D_teGgZz.js"><link rel="modulepreload" href="/_astro/media.BqRDc6LY.js"><script src="/js/theme-5.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -1517,8 +1558,8 @@ img.ldd{animation:img-in .6s ease both}
 </main>
 
 <footer><div class="ctn">
-  <div class="fg">
-    <div>
+  <div class="fx">
+    <div class="fx-b">
       <a class="logo flogo" href="/" style="opacity:1;padding:0"><picture><source srcset="/brand/logo-xplus.webp" type="image/webp"><img width="470" height="297" decoding="async" loading="lazy" src="/brand/logo-xplus.png" alt="X Plus Properties"></picture></a>
       <p class="fa">Dubai, United Arab Emirates<br><a href="tel:+971562000720">+971 56 200 0720</a><br><a href="https://wa.me/971562000720?text=Hello%2C%20I%20would%20like%20advice%20on%20Dubai%20off-plan%20property.">WhatsApp</a></p>
       <div class="soc">
@@ -1526,9 +1567,9 @@ img.ldd{animation:img-in .6s ease both}
         <a href="https://wa.me/971562000720?text=Hello%2C%20I%20would%20like%20advice%20on%20Dubai%20off-plan%20property." aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"></path></svg></a>
       </div>
     </div>
-    <div><p class="fh">Properties</p><a href="/">Off-plan properties in the UAE</a><a href="/off-plan-properties-dubai/">Off-plan properties in Dubai</a><a href="/off-plan-properties-abu-dhabi/">Off-plan properties in Abu Dhabi</a><a href="/off-plan-properties-ras-al-khaimah/">Off-plan properties in Ras Al Khaimah</a><a href="/off-plan-properties-sharjah/">Off-plan properties in Sharjah</a><a href="/off-plan-properties-ajman/">Off-plan properties in Ajman</a><a href="/off-plan-properties-umm-al-quwain/">Off-plan properties in Umm Al Quwain</a><a href="/off-plan-properties-fujairah/">Off-plan properties in Fujairah</a><a href="/new-launches-dubai/">New launches in Dubai</a><a href="/off-plan-apartments-dubai/">Off-plan apartments in Dubai</a><a href="/off-plan-villas-dubai/">Off-plan villas in Dubai</a><a href="/off-plan-townhouses-dubai/">Off-plan townhouses in Dubai</a><a href="/off-plan-penthouses-dubai/">Off-plan penthouses in Dubai</a><a href="/off-plan-villas-abu-dhabi/">Off-plan villas in Abu Dhabi</a><a href="/off-plan-townhouses-abu-dhabi/">Off-plan townhouses in Abu Dhabi</a><p class="fh gap">Projects</p><a href="/#projects">Projects of the month</a><a href="/new-launches-dubai/">New launches in Dubai</a><a href="/projects/branded-residences/">Branded residences</a><a href="/projects/">Search all projects</a><a href="/projects/waterfront/">Waterfront projects</a><a href="/projects/under-1-million/">Under AED 1 million</a><a href="/projects/luxury/">Luxury homes from AED 10 million</a><a href="/projects/villas/">Off-plan villas</a><a href="/projects/townhouses/">Off-plan townhouses</a><a href="/projects/post-handover-payment-plan/">Post-handover payment plans</a><a href="/#developers">All developers</a></div>
-    <div><p class="fh">About Us</p><a href="/about/">X Plus Properties</a><a href="/contact/">Contact Us</a><a href="/guides/">Buyer Guides</a><a href="https://wa.me/971562000720?text=Hello%2C%20I%20would%20like%20advice%20on%20Dubai%20off-plan%20property.">WhatsApp</a><a href="/privacy-policy/">Privacy Policy</a><p class="fh gap">Developers</p><a href="/developers/emaar/">Emaar</a><a href="/developers/damac/">DAMAC</a><a href="/developers/sobha/">Sobha</a><a href="/developers/binghatti/">Binghatti</a><a href="/developers/nakheel/">Nakheel</a><a href="/developers/aldar/">ALDAR</a><a href="/developers/">All developers</a></div>
-    <div><p class="fh">Services</p><a href="/#svc-advisory">Investment advisory</a><a href="/#svc-consulting">Consulting</a><a href="/#svc-escrow">Escrow and conveyancing</a><a href="/#svc-handover">Property handover</a><a href="/#svc-snagging">Snagging inspection</a><a href="/#svc-mortgage">Mortgage assistance</a><a href="/#svc-visas">Golden Visa</a></div>
+    <div class="fx-c fx-w"><p class="fh">Properties</p><div class="fx-2"><a href="/">Off-plan properties in the UAE</a><a href="/off-plan-properties-dubai/">Off-plan properties in Dubai</a><a href="/off-plan-properties-abu-dhabi/">Off-plan properties in Abu Dhabi</a><a href="/off-plan-properties-ras-al-khaimah/">Off-plan properties in Ras Al Khaimah</a><a href="/off-plan-properties-sharjah/">Off-plan properties in Sharjah</a><a href="/off-plan-properties-ajman/">Off-plan properties in Ajman</a><a href="/off-plan-properties-umm-al-quwain/">Off-plan properties in Umm Al Quwain</a><a href="/off-plan-properties-fujairah/">Off-plan properties in Fujairah</a><a href="/new-launches-dubai/">New launches in Dubai</a><a href="/off-plan-apartments-dubai/">Off-plan apartments in Dubai</a><a href="/off-plan-villas-dubai/">Off-plan villas in Dubai</a><a href="/off-plan-townhouses-dubai/">Off-plan townhouses in Dubai</a><a href="/off-plan-penthouses-dubai/">Off-plan penthouses in Dubai</a><a href="/off-plan-villas-abu-dhabi/">Off-plan villas in Abu Dhabi</a><a href="/off-plan-townhouses-abu-dhabi/">Off-plan townhouses in Abu Dhabi</a></div><p class="fh gap">Services</p><div class="fx-2 fx-s"><a href="/#svc-advisory">Investment advisory</a><a href="/#svc-consulting">Consulting</a><a href="/#svc-escrow">Escrow and conveyancing</a><a href="/#svc-handover">Property handover</a><a href="/#svc-snagging">Snagging inspection</a><a href="/#svc-mortgage">Mortgage assistance</a><a href="/#svc-visas">Golden Visa</a></div></div>
+    <div class="fx-c"><p class="fh">Projects</p><a href="/#projects">Projects of the month</a><a href="/new-launches-dubai/">New launches in Dubai</a><a href="/projects/branded-residences/">Branded residences</a><a href="/projects/">Search all projects</a><a href="/projects/waterfront/">Waterfront projects</a><a href="/projects/under-1-million/">Under AED 1 million</a><a href="/projects/luxury/">Luxury homes from AED 10 million</a><a href="/projects/villas/">Off-plan villas</a><a href="/projects/townhouses/">Off-plan townhouses</a><a href="/projects/post-handover-payment-plan/">Post-handover payment plans</a><a href="/#developers">All developers</a></div>
+    <div class="fx-c"><p class="fh">About Us</p><a href="/about/">X Plus Properties</a><a href="/contact/">Contact Us</a><a href="/guides/">Buyer Guides</a><a href="https://wa.me/971562000720?text=Hello%2C%20I%20would%20like%20advice%20on%20Dubai%20off-plan%20property.">WhatsApp</a><a href="/privacy-policy/">Privacy Policy</a><p class="fh gap">Developers</p><a href="/developers/emaar/">Emaar</a><a href="/developers/damac/">DAMAC</a><a href="/developers/sobha/">Sobha</a><a href="/developers/binghatti/">Binghatti</a><a href="/developers/nakheel/">Nakheel</a><a href="/developers/aldar/">ALDAR</a><a href="/developers/">All developers</a></div>
   </div>
   <div class="fpp"><p class="fh">Popular Projects</p><div class="fpp-l"><a href="/bugatti-residences/">Bugatti Residences by Binghatti</a><a href="/maserati-island/">Maserati Island</a><a href="/the-grounds-by-aldar/">The Grounds by Aldar</a><a href="/waterfront-by-missoni/">Waterfront by Missoni</a><a href="/the-st-regis-residences/">The St. Regis Residences</a><a href="/equiterra-2/">Equiterra 2</a><a href="/address-residences-al-maryah-island/">Address Residences Al Maryah Island</a><a href="/hayat-8/">HAYAT 8</a><a href="/palm-springs/">Palm Springs</a><a href="/jw-marriott-residences-yas-bay/">JW Marriott Residences Yas Bay</a><a href="/the-bay-interiors-by-missoni/">The Bay Interiors by Missoni</a><a href="/address-villas-tierra-and-palace-villas-ostra/">Address Villas Tierra &amp; Palace Villas Ostra</a><a href="/the-ritz-carlton-residences-al-maryah-island/">The Ritz-Carlton Residences, Al Maryah Island</a><a href="/nad-al-sheba-gardens-phase-12/">Nad Al Sheba Gardens Phase 12</a><a href="/yas-riva-reserve/">Yas Riva Reserve</a><a href="/talay-marsa-al-saadiyat/">Talay Marsa Al Saadiyat</a><a href="/bay-estate/">Bay Estate</a><a href="/wadeem-gardens-by-modon/">Wadeem Gardens by Modon</a><a href="/radisson-residences/">Radisson Residences</a><a href="/alva-at-the-valley/">ALVA at The Valley</a></div></div>
   <div class="fb"><span>© 2026 X Plus Properties</span><div><a href="/privacy-policy/">Privacy Policy</a></div></div>
@@ -1540,6 +1581,6 @@ img.ldd{animation:img-in .6s ease both}
 <span id="gwhint" class="sr">Use the left and right arrow keys to browse the photos</span>
 <div id="ckb" role="region" aria-label="Privacy" class="ckb"><b>We value your privacy</b><p>This site keeps only essential settings in your browser, such as this choice. Nothing is shared with advertisers. Saved for six months.</p><div><button type="button" data-ck="0" class="btn t">Reject all</button><button type="button" data-ck="1" class="btn">Accept all</button></div></div>
 <script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.B_Oe6NdI.js"></script>
-<script type="module" src="/_astro/Base.astro_astro_type_script_index_1_lang.Cl4J1_X3.js"></script>
+<script type="module" src="/_astro/Base.astro_astro_type_script_index_1_lang.waXZ5aSu.js"></script>
 </body>
 </html>
