@@ -1598,3 +1598,5 @@ html{scroll-padding-top:16px}
 html.vtt *,html.vtt *::before,html.vtt *::after{transition:none!important;animation-play-state:paused!important}
 html.vtt .pjh>img{view-transition-name:none}
 html.tt *,html.tt *::before,html.tt *::after{transition:none!important}
+/* home hero photo holds still on load (owner 2026-12-19: the photo "shakes" as the site opens): no 3.2s zoom-out under the blurred badge/search/tiles */
+.hero>.ph :is(img,video){animation:none}
