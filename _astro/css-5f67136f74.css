@@ -1577,3 +1577,16 @@ footer{padding:40px 0 24px}
 /* footer Properties list now 25 links (owner 2026-12-19: text overlapped on phone): 2 columns of 13 on wide screens, one column on phones */
 .fx-w>.fx-2:not(.fx-s){grid-template-rows:repeat(13,auto)}
 @media(max-width:760px){.fx-w>.fx-2:not(.fx-s){grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-flow:row}}
+/* about-the-developer card like the reference (owner 2026-12-19): logo only (no repeated name), card and photo near half each,
+   smaller logo; on phones the photo comes first and the numbers stack in rows with lines between */
+.abd-g{grid-template-columns:minmax(0,.92fr) minmax(0,1fr);gap:6px}
+.abd-l{margin:44px 0 24px;height:50px}
+.abd-l img{max-height:50px;max-width:190px}
+@media(max-width:1000px){.abd-g{grid-template-columns:minmax(0,1fr)}.abd-p{order:-1}.abd-f{grid-template-columns:minmax(0,1fr);gap:0}.abd-f div{padding:24px 0}.abd-l{margin:32px 0 20px}}
+.um-u,.um-n{color:var(--mute);font-size:14px;margin:8px 0 20px}
+.um-t{overflow-x:auto}
+.um-t table{width:100%;border-collapse:collapse;font-size:16px;min-width:760px}
+.um-t th{text-align:start;font-weight:500;font-size:14px;color:var(--mute);padding-block:12px 12px;padding-inline:0 12px;border-bottom:1px solid var(--line)}
+.um-t td{padding-block:14px 14px;padding-inline:0 12px;border-bottom:1px solid var(--line)}
+.um-t a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.um-t a:hover{opacity:.7}

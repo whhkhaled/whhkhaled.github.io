@@ -1620,6 +1620,12 @@ footer{padding:40px 0 24px}
 /* footer Properties list now 25 links (owner 2026-12-19: text overlapped on phone): 2 columns of 13 on wide screens, one column on phones */
 .fx-w>.fx-2:not(.fx-s){grid-template-rows:repeat(13,auto)}
 @media(max-width:760px){.fx-w>.fx-2:not(.fx-s){grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-flow:row}}
+/* about-the-developer card like the reference (owner 2026-12-19): logo only (no repeated name), card and photo near half each,
+   smaller logo; on phones the photo comes first and the numbers stack in rows with lines between */
+.abd-g{grid-template-columns:minmax(0,.92fr) minmax(0,1fr);gap:6px}
+.abd-l{margin:44px 0 24px;height:50px}
+.abd-l img{max-height:50px;max-width:190px}
+@media(max-width:1000px){.abd-g{grid-template-columns:minmax(0,1fr)}.abd-p{order:-1}.abd-f{grid-template-columns:minmax(0,1fr);gap:0}.abd-f div{padding:24px 0}.abd-l{margin:32px 0 20px}}
 </style><link rel="modulepreload" href="/_astro/urls.BPUnmDnC.js"><link rel="modulepreload" href="/_astro/site.D_teGgZz.js"><link rel="modulepreload" href="/_astro/media.BqRDc6LY.js"><script src="/js/theme-5.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
