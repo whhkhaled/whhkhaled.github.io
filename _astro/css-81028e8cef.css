@@ -1712,7 +1712,7 @@ html{background:#0f0f11}
 @media(max-width:600px){.pm .two .btn{width:100%}}
 /* about page service cards: "Ask about <service> ›" (was "Learn more"), a long service name wraps inside the button */
 .svc .btn{white-space:normal;text-align:center;height:auto;min-height:48px;line-height:1.25;padding-top:12px;padding-bottom:12px}
-.um-n+h2{margin-top:56px}
+.um-n+h2{margin-top:56px}.um-n+h2+p{margin-top:16px}
 .um-g{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px 32px}
 .um-g a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .um-g a:hover{opacity:.7}
