@@ -1713,6 +1713,39 @@ header.fix.up{transform:none}
 @media(max-width:760px){.hero{height:auto;min-height:calc(100svh - 190px)}.hero .acts{padding-bottom:24px}}
 /* no word reveal on section titles (owner 2026-12-19): any old split title shows at once */
 .wd>span{translate:none;transition:none}
+/* lead popup on phones stays still (owner 2026-12-19, video: the form slid up and down inside the card):
+   tighter spacing so the whole form fits the visible screen = nothing to scroll or bounce; no entrance slide */
+@media(max-width:760px){
+.xlm,.xlm.wide,.lm-o.on .xlm{transform:none;transition:opacity .15s}
+.lm-in{overscroll-behavior:none}
+.lm-b{padding:12px 16px 14px}
+.lm-ag{margin:0 0 12px}
+.lm-ag img{width:44px;height:44px}
+.lm-ag b{font-size:16px}
+.lm-b h2,.lm-b h3{font-size:24px;line-height:1.15}
+.lm-b>p{margin:8px 0 14px;font-size:14px;line-height:1.4}
+.lm-f{gap:10px}
+.lm-f input:not([type=checkbox]),.lm-tel{height:44px;min-height:44px}
+.lm-f .btn{height:46px;min-height:46px}
+.lm-f .ck{font-size:12px;line-height:1.35}
+.lm-f .fine{font-size:11.5px;line-height:1.35;margin:0}
+.lm-or{margin:12px 0}
+.lm-b>p.lm-c{font-size:13.5px}
+}
+/* country code picker (owner 2026-12-19): no black box around the flag while choosing a country; the phone field keeps its own quiet border */
+.cc select:focus,.cc select:focus-visible{outline:none;box-shadow:none;border-color:transparent}
+.cc:focus-within{outline:none;box-shadow:none}
+.lm-tel:focus-within,.cf .tel:focus-within{outline:none;box-shadow:none}
+/* no white strip under the footer on phones (owner 2026-12-19): the 76px room kept for the WhatsApp button now sits inside the dark footer,
+   and the page edge behind Safari's bottom bar / bounce is the footer colour */
+html{background:#0f0f11}
+@media(max-width:600px){body{padding-bottom:0}footer{padding-bottom:calc(24px + 76px + env(safe-area-inset-bottom))}}
+/* project section tabs on phones like metropolitan.realestate (owner 2026-12-19: ours sat too low under an empty header space):
+   a floating rounded bar 16px from the top and sides; it steps down below the menu only while the menu is showing */
+@media(max-width:760px){
+.sn{top:16px;inset-inline-start:16px;inset-inline-end:16px;border-radius:12px;border-width:1px;padding:4px;box-shadow:0 4px 16px rgba(0,0,0,.12);transition:opacity .2s,visibility .2s,transform .2s,top .25s var(--ease,ease)}
+.hd-up .sn{top:68px}
+}
 </style><link rel="modulepreload" href="/_astro/urls.BPUnmDnC.js"><link rel="modulepreload" href="/_astro/site.CybZ9XLw.js"><link rel="modulepreload" href="/_astro/media.BqRDc6LY.js"><script src="/js/theme-6.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
