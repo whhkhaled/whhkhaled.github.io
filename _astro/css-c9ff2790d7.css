@@ -1613,3 +1613,8 @@ header.fix{position:fixed;transform:translateY(-100%);transition:transform .28s 
 header.fix.up{transform:none}
 .hd-up .art{top:96px}.hd-up .gsd{top:96px}
 @media (prefers-reduced-motion:reduce){header.fix{transition:none}}
+/* menu: the Dubai link with an arrow icon instead of "View all ... ›" (owner 2026-12-19) */
+.mfoot a.mfk{display:inline-flex;align-items:center;gap:8px}
+.mfoot a.mfk::after{content:none}
+.mfoot a.mfk svg{transition:transform .2s var(--ease,ease)}
+.mfoot a.mfk:hover svg{transform:translateX(4px)}
