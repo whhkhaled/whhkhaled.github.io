@@ -1342,7 +1342,7 @@ main>.sec+.sec{border-top:1px solid transparent;border-image:linear-gradient(90d
 .pjh>img{view-transition-name:pj-photo}
 ::view-transition-group(pj-photo){animation-duration:.6s;animation-timing-function:cubic-bezier(.4,0,.2,1)}
 ::view-transition-old(pj-photo),::view-transition-new(pj-photo){height:100%;object-fit:cover;overflow:hidden}
-/* 2. light / dark: the new theme opens as a circle from the switch (/js/theme-5.js) */
+/* 2. light / dark: the new theme opens as a circle from the switch (/js/theme-6.js) */
 html.vtt::view-transition-old(root),html.vtt::view-transition-new(root){animation:none;mix-blend-mode:normal}
 html.vtt header{view-transition-name:none}
 /* 3. home: the city moves slower than the page, the hero text leaves softly */
@@ -1591,10 +1591,10 @@ html{scroll-padding-top:16px}
 .arb h2{scroll-margin-top:20px}
 .art{top:24px}
 :root:has(.pjh,.gld) #hd::after{position:fixed;top:0;bottom:auto;z-index:31}
-.um-u,.um-n{color:var(--mute);font-size:14px;margin:8px 0 20px}
-.um-t{overflow-x:auto}
-.um-t table{width:100%;border-collapse:collapse;font-size:16px;min-width:760px}
-.um-t th{text-align:start;font-weight:500;font-size:14px;color:var(--mute);padding-block:12px 12px;padding-inline:0 12px;border-bottom:1px solid var(--line)}
-.um-t td{padding-block:14px 14px;padding-inline:0 12px;border-bottom:1px solid var(--line)}
-.um-t a{color:inherit;text-decoration:underline;text-underline-offset:3px}
-.um-t a:hover{opacity:.7}
+/* light/dark switch freeze (2026-12-19): while the circle opens (html.vtt, /js/theme-6.js) the page holds still, so the
+   browser animates one finished picture instead of redrawing the whole page every frame (colour fades on every element,
+   photo zoom, shines, loading sweeps under the glass blurs) and the project photo is not lifted out as a second layer.
+   Without view transitions (html.tt) the colours switch in one frame. Nothing changes once the switch is done. */
+html.vtt *,html.vtt *::before,html.vtt *::after{transition:none!important;animation-play-state:paused!important}
+html.vtt .pjh>img{view-transition-name:none}
+html.tt *,html.tt *::before,html.tt *::after{transition:none!important}
