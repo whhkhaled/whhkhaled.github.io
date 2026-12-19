@@ -1583,3 +1583,11 @@ footer{padding:40px 0 24px}
 .abd-l{margin:44px 0 24px;height:50px}
 .abd-l img{max-height:50px;max-width:190px}
 @media(max-width:1000px){.abd-g{grid-template-columns:minmax(0,1fr)}.abd-p{order:-1}.abd-f{grid-template-columns:minmax(0,1fr);gap:0}.abd-f div{padding:24px 0}.abd-l{margin:32px 0 20px}}
+/* header scrolls away with the page like metropolitan.realestate (owner 2026-12-19): never fixed, no sticky offsets */
+header.fix{position:absolute}
+html{scroll-padding-top:16px}
+.svc{scroll-margin-top:24px}
+.pj-sec{scroll-margin-top:16px}
+.arb h2{scroll-margin-top:20px}
+.art{top:24px}
+:root:has(.pjh,.gld) #hd::after{position:fixed;top:0;bottom:auto;z-index:31}
