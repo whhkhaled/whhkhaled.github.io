@@ -1558,3 +1558,19 @@ footer{padding:40px 0 24px}
 .bn .bkb::before{display:none}
 }
 @media(max-width:760px){.bn .bk{height:300px;margin-top:8px}.bkb{--s:.39;inset-inline-start:57%;top:-12%}}
+/* footer after merging Projects into Properties (owner 2026-12-19): brand | Properties (2 cols, wide) | About+Developers */
+.fx{grid-template-columns:232px minmax(0,2.6fr) minmax(0,1fr)}
+.fx-w{grid-column:span 1}
+@media(max-width:1200px){.fx{grid-template-columns:repeat(3,minmax(0,1fr))}.fx-b{grid-column:1/-1}.fx-w{grid-column:span 2}}
+@media(max-width:760px){.fx{grid-template-columns:repeat(2,minmax(0,1fr))}.fx-w{grid-column:1/-1}}
+/* lead popup phone field: one bordered box with the flag picker (.cc) + number, like the in-page forms */
+.lm-tel{display:flex;align-items:center;gap:10px;height:48px;border:1px solid var(--line);border-radius:8px;background:var(--soft);padding:0 14px;transition:border-color .2s}
+.lm-tel:focus-within{border-color:#6a6a70}
+.lm-tel.bad{border-color:#c0504d}
+.lm-f .lm-tel input[type=tel]{flex:1;height:100%;border:0;border-radius:0;background:transparent;padding:0;box-shadow:none}
+.lm-f .lm-tel input[type=tel]:focus-visible{box-shadow:none}
+.lm-f .lm-tel .cc select{height:100%;padding:0;border:0;border-radius:0}
+.lm-f .lm-tel .cc select:focus-visible{box-shadow:none}
+[data-theme=light] .lm-tel{background:#fff}
+[data-theme=light] .lm-f .lm-tel :is(input,select){background:transparent}
+[data-theme=light] .lm-tel:focus-within{border-color:#0b0b0c}
