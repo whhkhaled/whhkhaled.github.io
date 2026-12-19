@@ -1639,6 +1639,32 @@ header.fix.up{transform:none}
 .lm-or{margin:24px 0}
 .lm-b>p.lm-c{font-size:14px;line-height:1.4;margin:0}
 }
+/* home "Latest Off-Plan Projects" on phones like metropolitan.realestate (owner 2026-12-19): one card = full row width, 16px gap,
+   native swipe that stops on every card, the page never moves up/down during a sideways swipe (the rail cannot scroll
+   vertically, no card transform/opacity effect), all cards one height with the meta row on the bottom, small dots in a soft
+   pill 24px under the cards (.ldt, run by src/scripts/latest-more.js), "Load more projects" full width 32px below.
+   Desktop: the grid as before, "Load more projects" centred under it. */
+.ldt{display:none}
+.lmore{display:flex;align-items:center;justify-content:center;min-width:240px;margin:40px auto 0;cursor:pointer}
+.lmore[hidden]{display:none}
+.lmore:disabled{cursor:progress}
+@media(max-width:760px){
+#latest{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:100%;gap:16px;align-items:stretch;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+#latest::-webkit-scrollbar{display:none}
+#latest>.pc{scroll-snap-align:start;scroll-snap-stop:always;height:auto;transform:none!important;translate:none!important;scale:none!important;opacity:1!important;transition:border-color .5s var(--ease)}
+#latest>.pc .in{flex:1 1 auto}
+.ldt{display:flex;width:max-content;gap:4px;margin:24px auto 0;padding:4px;border-radius:12px;background:rgba(255,255,255,.06)}
+.ldt i{width:7px;height:7px;border-radius:99px;background:rgba(255,255,255,.24);cursor:pointer;transition:background .3s}
+.ldt i.on{background:#fff}
+[data-theme=light] .ldt{background:rgba(0,0,0,.045)}
+[data-theme=light] .ldt i{background:rgba(0,0,0,.15)}[data-theme=light] .ldt i.on{background:rgba(11,11,12,.72)}
+.lmore{width:100%;min-width:0;height:48px;margin-top:32px;padding:0 20px;border-radius:8px;font-size:16px;font-weight:400}
+}
+/* footer Properties on phones (owner 2026-12-19: one long column): two even columns side by side, row by row, short line height */
+@media(max-width:760px){
+  .fx-w>.fx-2:not(.fx-s){grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-flow:row;column-gap:16px;row-gap:2px}
+  .fx-w>.fx-2:not(.fx-s) a{font-size:13.5px;line-height:1.3;padding:7px 0;min-height:0}
+}
 .um-u,.um-n{color:var(--mute);font-size:14px;margin:8px 0 20px}
 .um-t{overflow-x:auto}
 .um-t table{width:100%;border-collapse:collapse;font-size:16px;min-width:760px}
