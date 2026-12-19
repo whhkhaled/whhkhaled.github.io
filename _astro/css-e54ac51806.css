@@ -1618,6 +1618,27 @@ header.fix.up{transform:none}
 .mfoot a.mfk::after{content:none}
 .mfoot a.mfk svg{transition:transform .2s var(--ease,ease)}
 .mfoot a.mfk:hover svg{transform:translateX(4px)}
+/* owner 2026-12-19: no text starts hidden. The hero lines only move in; they are never transparent on load */
+@keyframes h-in{from{transform:translateY(22px)}}
+/* owner 2026-12-19: lead popup (#lmo) on phones = metropolitan's mobile popup: card 16px inside the screen (above the header),
+   never taller than the visible screen (100dvh), fixed top bar (title + close), only the body scrolls; page locked in LeadModal.jsx */
+@media(max-width:760px){
+.lm-o{align-items:center;padding-block:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-bottom));padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right));overscroll-behavior:contain}
+@supports(height:100dvh){.lm-o{bottom:auto;height:100dvh}}
+.xlm,.xlm.wide{width:100%;max-height:100%;border-radius:8px;transform:translateY(12px)}
+.lm-h{padding:16px;align-items:center;border-bottom:1px solid var(--line)}
+.lm-h span{font-size:18px;font-weight:500;line-height:1.2}
+.lm-x{width:38px;height:38px;margin-block:0 0;margin-inline:0 -6px}
+.lm-in{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.lm-b{padding:16px}
+.lm-ag{margin:0 0 24px;gap:8px}
+.lm-ag img{width:72px;height:72px}
+.lm-ag b{font-size:18px;line-height:1.3}
+.lm-b h2,.lm-b h3{font-size:32px;line-height:1.1}
+.lm-b>p{margin:16px 0 24px}
+.lm-or{margin:24px 0}
+.lm-b>p.lm-c{font-size:14px;line-height:1.4;margin:0}
+}
 .um-u,.um-n{color:var(--mute);font-size:14px;margin:8px 0 20px}
 .um-t{overflow-x:auto}
 .um-t table{width:100%;border-collapse:collapse;font-size:16px;min-width:760px}
