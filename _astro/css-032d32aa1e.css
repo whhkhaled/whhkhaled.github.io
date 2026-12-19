@@ -1511,7 +1511,53 @@ footer{padding:40px 0 24px}
 /* project name clearly visible in the brochure (owner 2026-12-19: trust before the form) */
 .bkl span{display:block;font-size:40px;line-height:1.1;letter-spacing:-.02em;margin:4px 0 2px}
 .bkr small .bkpn{display:block;font-size:24px;font-weight:700;color:#0b0b0c;margin-bottom:4px}
-@media(max-width:760px){.bn .bk{height:300px;margin-top:-40px}.bkb{--s:.39;inset-inline-start:57%;top:-12%}}
+/* floor plans popup (#fpm, ProjectView + project.js): white card over a dimmed, blurred page; header + X, small
+   brochure, heading, text, underline form, black full-width button. Black/white only, no glow. */
+.fpm{width:calc(100vw - 32px);max-width:520px;max-height:calc(100dvh - 32px);margin:auto;padding:0;border:0;border-radius:16px;background:#fff;color:#0b0b0c;color-scheme:light;overflow:auto;overscroll-behavior:contain;
+  --ink:#0b0b0c;--mute:#6b6b70;--line:rgba(11,11,12,.12);--tint:#f2f2f3;--tint2:#e6e6e8;--act:#0b0b0c}
+.fpm::backdrop{background:rgba(11,11,12,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+:root:has(#fpm[open]){overflow:hidden}
+.fpm[open]{animation:fpm-in .4s var(--ease,ease) both}
+@keyframes fpm-in{from{opacity:0;transform:translateY(16px)}}
+@media(prefers-reduced-motion:reduce){.fpm[open]{animation:none}}
+.fpm-c{padding:0 28px 24px}
+.fpm-hd{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px;margin:0 -28px 20px;padding-block:0 0;padding-inline:28px 12px;background:#fff;border-bottom:1px solid var(--line)}
+.fpm-hd h2{margin:0;font-size:18px;font-weight:600;line-height:1.2;letter-spacing:0;color:#0b0b0c}
+.fpm-vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fpm-x{flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;color:#0b0b0c;cursor:pointer;transition:background .2s}
+.fpm-x:hover{background:var(--tint)}
+.fpm-x:focus-visible{outline:2px solid #0b0b0c;outline-offset:2px}
+.fpm-b{position:relative;height:150px;margin:0 0 20px;border-radius:12px;background:#f2f2f3;overflow:hidden;perspective:1000px;perspective-origin:50% 50%}
+.fpm-b .bkb{--s:.26;left:50%;top:calc(50% - 198px)}
+.fpm-b .bkb::before{opacity:.35}
+.fpm h3{margin:0 0 8px;font-size:24px;font-weight:600;line-height:1.2;letter-spacing:-.01em;color:#0b0b0c}
+.fpm-p{margin:0 0 16px;font-size:15px;line-height:1.5;color:var(--mute)}
+.fpm form{max-width:none;gap:12px}
+.fpm form input[type=text],.fpm form input[type=email],.fpm .tel{height:52px;padding:0 4px;border:0;border-bottom:1px solid rgba(11,11,12,.2);border-radius:0;background:transparent;color:#0b0b0c;font-size:16px}
+.fpm .tel input{color:#0b0b0c}
+.fpm input::placeholder{color:#8a8a90}
+.fpm form input[type=text]:focus,.fpm form input[type=email]:focus,.fpm .tel:focus-within{outline:0;border-bottom-color:#0b0b0c}
+.fpm .tel input:focus{outline:0}
+.fpm .ck{margin-top:4px;font-size:12px;color:var(--mute);cursor:pointer}
+.fpm .ck input{accent-color:#0b0b0c}
+#fpm .btn{width:100%;height:52px;margin-top:4px;background:#0b0b0c;background-image:none;color:#fff;font-weight:500}
+#fpm .btn:hover{background:#2a2a2e}
+#fpm .btn::after{content:none}
+.fpm .fine{text-align:center;font-size:12px;color:var(--mute)}
+.fpm .fine a{color:#0b0b0c}
+.fpm [role=status]{background:var(--tint);color:#0b0b0c}
+.fpm [role=status] a{color:#0b0b0c}
+@media(max-width:760px){.fpm-c{padding:0 20px 20px}.fpm-hd{margin:0 -20px 16px;padding-block:0 0;padding-inline:20px 8px;height:56px}.fpm h3{font-size:22px}.fpm-b{height:132px}}
+/* floors banner on phones (owner 2026-12-19, like Metropolitan): one section, one dark colour behind text and book;
+   heading, text, full-width button, then the open book below it, cropped by the section bottom, never over the button */
+@media(max-width:760px){
+.bn{background:#0d1117}
+.bn .ctn{gap:24px;padding-bottom:0}
+.bn .btn{width:100%}
+.bn .bk{background:transparent}
+.bn .bkb::before{display:none}
+}
+@media(max-width:760px){.bn .bk{height:300px;margin-top:8px}.bkb{--s:.39;inset-inline-start:57%;top:-12%}}
 /* Area and developer guides (/areas/..., /developers/<dev>/). Sizes measured on the reference site at 1440 px;
    colours are ours (black, white buttons). Loaded only by the guide views. */
 main .sh>div>h2{margin:0}
