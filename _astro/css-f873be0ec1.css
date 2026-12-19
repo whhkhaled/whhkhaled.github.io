@@ -1562,3 +1562,8 @@ main .sh>div>h2{margin:0}
 
 .gxl{margin:18px 0 0;font-size:15px;color:var(--mute)}.gxl a{color:inherit;text-decoration:underline;text-underline-offset:3px}.gxl a:hover{color:var(--ink,#000)}
 .mk-more-l{list-style:none;padding:0;margin:18px 0 8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px 28px}.mk-more-l a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-size:15px}.mk-more-l a:hover{opacity:.7}
+.mk .mk-snap{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin:0 0 16px}
+.mk .mk-snap div{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.mk .mk-snap dt{color:var(--mute);font-size:14px;margin:0 0 4px}
+.mk .mk-snap dd{margin:0;font-size:24px;font-weight:600}
+.mk-more-l .mk-c{color:var(--mute);font-size:14px;margin-inline-start:4px}
