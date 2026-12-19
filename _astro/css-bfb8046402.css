@@ -1665,6 +1665,9 @@ header.fix.up{transform:none}
   .fx-w>.fx-2:not(.fx-s){grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;grid-auto-flow:row;column-gap:16px;row-gap:2px}
   .fx-w>.fx-2:not(.fx-s) a{font-size:13.5px;line-height:1.3;padding:7px 0;min-height:0}
 }
+/* home on phones (owner 2026-12-19): the first screen also shows the next heading "Off-Plan Projects of the Month";
+   hero no longer fills the whole screen, less empty space under the tiles */
+@media(max-width:760px){.hero{height:auto;min-height:calc(100svh - 190px)}.hero .acts{padding-bottom:24px}}
 /* Area and developer guides (/areas/..., /developers/<dev>/). Sizes measured on the reference site at 1440 px;
    colours are ours (black, white buttons). Loaded only by the guide views. */
 main .sh>div>h2{margin:0}
