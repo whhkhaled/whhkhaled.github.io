@@ -8,7 +8,7 @@ X Plus Properties covers off-plan properties in the UAE only: new launches, off-
 
 - [Off-plan properties in the UAE](https://xplusproperties.com/): latest off-plan projects across all seven emirates
 - [Off-plan properties in Dubai](https://xplusproperties.com/off-plan-properties-dubai/): Dubai off-plan projects by area, price, payment plan and handover
-- [Off-plan properties in Abu Dhabi](https://xplusproperties.com/off-plan-properties-abu-dhabi/): Abu Dhabi off-plan projects with prices and handover dates
+- [Off-plan projects in Abu Dhabi](https://xplusproperties.com/off-plan-projects-abu-dhabi/): Abu Dhabi off-plan projects with prices and handover dates
 - [Off-plan properties in Ras Al Khaimah](https://xplusproperties.com/off-plan-properties-ras-al-khaimah/): Ras Al Khaimah off-plan projects
 - [Off-plan properties in Sharjah](https://xplusproperties.com/off-plan-properties-sharjah/): Sharjah off-plan projects
 - [Search all projects](https://xplusproperties.com/projects/): every off-plan project, filtered by price, type and handover
@@ -16,7 +16,7 @@ X Plus Properties covers off-plan properties in the UAE only: new launches, off-
 ## New projects
 
 - [New projects in Dubai](https://xplusproperties.com/new-projects-dubai/): the latest new launches in Dubai
-- [New projects in Abu Dhabi](https://xplusproperties.com/off-plan-properties-abu-dhabi/#new-projects): the latest new launches in Abu Dhabi
+- [New projects in Abu Dhabi](https://xplusproperties.com/off-plan-projects-abu-dhabi/#new-projects): the latest new launches in Abu Dhabi
 
 ## Off-plan properties by type
 
