@@ -1,0 +1,1 @@
+var i=e=>document.dispatchEvent(new CustomEvent("xp:want",{detail:e})),a=null,l=[],n=e=>{for(a=e;l.length;)e(...l.shift());return()=>{a===e&&(a=null)}},t=null,r=[],u=e=>{for(t=e;r.length;)e(r.shift());return()=>{t===e&&(t=null)}},s=e=>{if(t)return t(e);r.push(e),i("lightbox")},v=e=>document.dispatchEvent(new CustomEvent("xp:ready",{detail:e}));export{u as i,v as n,n as r,s as t};
