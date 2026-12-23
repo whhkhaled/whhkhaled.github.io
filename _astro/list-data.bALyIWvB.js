@@ -1,0 +1,1 @@
+var e=null,r="/data/list.json",s="/_astro/list-a61ee9a877.json",o=t=>fetch(t).then(a=>{if(!a.ok)throw new Error(a.status);return a.json()}),n=()=>e||(e=o(s).catch(()=>new Promise(t=>setTimeout(t,800)).then(()=>o(r))).catch(t=>{throw e=null,t}));export{n as t};
