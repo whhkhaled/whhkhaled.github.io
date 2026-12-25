@@ -1,0 +1,1 @@
+var s=/-\d+x\d+(\.\w+)$/,e="?v=3",l=/^(photos-\d+|img\/[cp])\//,c=(t,a="thumb")=>{if(!t)return"";if(/^(data:|https?:)/.test(t))return t;const r=t.replace(/^\//,"").replace(/\?v=\d+$/,"");return/^(photos-\d+|img\/p)\//.test(r)?"/"+(a==="full"?r.replace(s,"$1"):r)+e:"/"+(l.test(r)?r+e:t.replace(/^\//,""))};export{c as t};
